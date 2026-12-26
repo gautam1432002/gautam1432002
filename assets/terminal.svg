@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 265" width="100%">
+  <defs>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8">
+        <animate attributeName="stop-color" values="#38bdf8;#a855f7;#22c55e;#38bdf8" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#a855f7">
+        <animate attributeName="stop-color" values="#a855f7;#38bdf8;#a855f7;#a855f7" dur="8s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f0c29" />
+      <stop offset="50%" stop-color="#141036" />
+      <stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .title { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13px; fill: #94a3b8; }
+    .cmd { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 14px; font-weight: 700; fill: #38bdf8; }
+    .out { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13.5px; fill: #e2e8f0; }
+    .accent { fill: #a855f7; font-weight: 600; }
+    .green { fill: #22c55e; font-weight: 600; }
+    .fade1 { opacity: 0; animation: fadeIn 0.6s ease forwards 0.2s; }
+    .fade2 { opacity: 0; animation: fadeIn 0.6s ease forwards 0.8s; }
+    .fade3 { opacity: 0; animation: fadeIn 0.6s ease forwards 1.4s; }
+    .cursor { animation: blink 1s step-end infinite; }
+    @keyframes fadeIn { to { opacity: 1; } }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+  </style>
+
+  <rect x="6" y="6" width="888" height="253" rx="14" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.8" />
+  <path d="M 6 20 Q 6 6 20 6 L 880 6 Q 894 6 894 20 L 894 42 L 6 42 Z" fill="#1a163f" opacity="0.85" />
+  <line x1="6" y1="42" x2="894" y2="42" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="1" />
+  <circle cx="28" cy="24" r="6" fill="#ff5f56" />
+  <circle cx="48" cy="24" r="6" fill="#ffbd2e" />
+  <circle cx="68" cy="24" r="6" fill="#27c93f" />
+  <text x="450" y="28" text-anchor="middle" class="title">Gautam Verma ~ $ developer</text>
+
+  <g class="fade1">
+    <text x="28" y="74" class="cmd">$ whoami</text>
+    <text x="28" y="96" class="out">&gt; <tspan class="accent">Gautam Verma</tspan> — Backend Developer × Flutter Engineer × GenAI Explorer</text>
+  </g>
+
+  <g class="fade2">
+    <text x="28" y="132" class="cmd">$ cat tech_stack.json</text>
+    <text x="28" y="154" class="out">&gt; { "languages": ["Python", "Java", "Dart", "JavaScript", "C#"],</text>
+    <text x="44" y="176" class="out">"frameworks": ["Flutter", "Django", "Spring Boot", "React", "React Native"] }</text>
+  </g>
+
+  <g class="fade3">
+    <text x="28" y="212" class="cmd">$ system --status</text>
+    <text x="28" y="234" class="out">&gt; <tspan class="green">ONLINE</tspan> • Indore, India • Shipping interfaces from another timeline</text>
+    <rect x="615" y="221" width="9" height="16" fill="#38bdf8" filter="url(#glow)" class="cursor" />
+  </g>
+</svg>

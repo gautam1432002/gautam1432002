@@ -1,145 +1,98 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/gautam1432002/gautam1432002/main/assets/banner.svg" width="100%"/>
+<img src="./assets/valley-banner.png" alt="Gautam Verma Cosmic Banner" width="100%" />
+
+<br/><br/>
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Gautam+Verma+~+%24+developer;Backend+Developer+%C3%97+Flutter+Engineer+%C3%97+GenAI+Explorer;Building+Glassmorphic+UIs+%26+Scalable+Systems" alt="Typing SVG" />
+</a>
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=gautam1432002&label=SIGNAL+RECEIVED&color=ff00e0&style=for-the-badge&labelColor=0f0c29)
+![Signal Received](https://komarev.com/ghpvc/?username=gautam1432002&label=SIGNAL+RECEIVED&color=a855f7&style=for-the-badge&labelColor=0f0c29)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f7ff,100:ff00e0&height=3&section=header"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,50:a855f7,100:0f0c29&height=3&section=header"/>
 
 ## 〔 SYSTEM.PROFILE 〕
 
-```yaml
-identity:
-  name: "Gautam Verma"
-  role: "Backend Developer × Flutter Engineer × GenAI Explorer"
-  base: "Indore, India"
-  status: "Final-year B.Tech CSE @ Swami Vivekanand College of Engineering (RGPV Bhopal)"
-  graduation: "June 2026"
-  current_frequency: "Cricket stats, space aesthetics, IPL season builds"
-  build_philosophy: "Ship interfaces that feel like they're from another timeline"
-```
+<div align="center">
+  <img src="./assets/terminal.svg" alt="System Profile Terminal" width="100%" />
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff00e0,100:00f7ff&height=3&section=header"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:38bdf8,100:0f0c29&height=3&section=header"/>
 
 ## 〔 CONTRIBUTION.GRID 〕 <sub>live // eaten in real time</sub>
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gautam1432002/gautam1432002/output/github-contribution-grid-snake-dark.svg">
-  <img alt="snake animation" src="https://raw.githubusercontent.com/gautam1432002/gautam1432002/output/github-contribution-grid-snake.svg" width="100%">
-</picture>
-
-<sub>⚠️ activates once the snake workflow (from earlier — snake.yml) is added to your profile repo</sub>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gautam1432002/gautam1432002/output/github-contribution-grid-snake-dark.svg">
+    <img alt="snake animation" src="https://raw.githubusercontent.com/gautam1432002/gautam1432002/output/github-contribution-grid-snake.svg" width="100%">
+  </picture>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f7ff,100:ff00e0&height=3&section=header"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,50:a855f7,100:0f0c29&height=3&section=header"/>
 
 ## 〔 TECH.STACK 〕
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,dart,flutter,django,react,js,cs,dotnet,mysql,git,vscode,figma&theme=dark&perline=6" />
+<img src="https://skillicons.dev/icons?i=py,java,dart,flutter,django,spring,react,js,cs,dotnet,postgres,mysql,git,vscode,figma&theme=dark&perline=8" />
 
 <br/><br/>
 
-![Python](https://img.shields.io/badge/-Python-0F0C29?style=for-the-badge&logo=python&logoColor=00F7FF)
-![Flutter](https://img.shields.io/badge/-Flutter-0F0C29?style=for-the-badge&logo=flutter&logoColor=00F7FF)
-![Django](https://img.shields.io/badge/-Django-0F0C29?style=for-the-badge&logo=django&logoColor=00F7FF)
-![React](https://img.shields.io/badge/-React-0F0C29?style=for-the-badge&logo=react&logoColor=00F7FF)
-![C#](https://img.shields.io/badge/-C%23-0F0C29?style=for-the-badge&logo=csharp&logoColor=00F7FF)
-![.NET](https://img.shields.io/badge/-.NET-0F0C29?style=for-the-badge&logo=dotnet&logoColor=00F7FF)
+![Python](https://img.shields.io/badge/-Python-0F0C29?style=for-the-badge&logo=python&logoColor=38BDF8)
+![Java](https://img.shields.io/badge/-Java-0F0C29?style=for-the-badge&logo=openjdk&logoColor=A855F7)
+![Flutter](https://img.shields.io/badge/-Flutter-0F0C29?style=for-the-badge&logo=flutter&logoColor=38BDF8)
+![Django](https://img.shields.io/badge/-Django-0F0C29?style=for-the-badge&logo=django&logoColor=22C55E)
+![React](https://img.shields.io/badge/-React-0F0C29?style=for-the-badge&logo=react&logoColor=38BDF8)
+![Spring Boot](https://img.shields.io/badge/-Spring_Boot-0F0C29?style=for-the-badge&logo=spring-boot&logoColor=22C55E)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff00e0,100:00f7ff&height=3&section=header"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:38bdf8,100:0f0c29&height=3&section=header"/>
 
 ## 〔 FEATURED.BUILDS 〕
 
-<table align="center">
-<tr>
-<td width="50%" valign="top">
-
-### 🪐 Nexus
-**Planetary dashboard, Flutter**
-Glassmorphic space-themed app aggregating NASA APOD, ISS tracking, Open-Meteo & Wikipedia into one live cosmic feed. Custom `ApiClient` with stale-cache fallback, skeleton loaders, native Android 13+ predictive back.
-
-`Flutter` `Dart` `REST APIs` `Glassmorphism`
-
-</td>
-<td width="50%" valign="top">
-
-### 🎵 SyncWave
-**Synchronized group music streaming**
-Django + Channels + Redis + WebSockets hitting sub-15ms sync accuracy via NTP-style timestamp scheduling, with a yt-dlp backend for direct audio extraction.
-
-`Django` `WebSockets` `Redis` `Real-time Systems`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📄 ProbablePaper AI
-**Exam question predictor**
-Predicts high-probability questions for Indian competitive exams using spaCy NER, TF-IDF, and QLoRA fine-tuned TinyLlama 1.1B — fully local inference, no external API dependency.
-
-`spaCy` `sklearn` `QLoRA` `Streamlit`
-
-</td>
-<td width="50%" valign="top">
-
-### 🏏 CricFlow AI
-**Live IPL agent-workflow dashboard**
-Kanban-style visualization of AI agent workflows during live matches — React + Vite, Tailwind, Framer Motion, dark glassmorphism.
-
-`React` `Framer Motion` `Tailwind`
-
-</td>
-</tr>
-</table>
-
 <div align="center">
+  <img src="./assets/featured-builds.svg" alt="Featured Builds" width="100%" />
 
-### 🎓 TaarnumayExpo
-**Tech-fest event app** — React Native Expo + Django, CRED/Jupiter-inspired dark UI with glassmorphic nav & capsule tap animations.
-`React Native` `Expo` `Django`
+  <br/><br/>
 
+  **More Builds:** 🎓 **Taarunyam** (`React Native` `Expo` `Django`) • 🛡️ **PhishGuard** (`React` `Flask` `AI Security`) • 📨 **ProReach** (`React Native` `Firebase`)
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f7ff,100:ff00e0&height=3&section=header"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,50:a855f7,100:0f0c29&height=3&section=header"/>
 
 ## 〔 LIVE.METRICS 〕
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=gautam1432002&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f7ff&icon_color=ff00e0&text_color=c9d1d9" width="48%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gautam1432002&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f7ff&text_color=c9d1d9" width="42%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=gautam1432002&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=38bdf8&icon_color=a855f7&text_color=e2e8f0" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gautam1432002&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=38bdf8&text_color=e2e8f0" width="43%"/>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=gautam1432002&theme=tokyonight&hide_border=true&background=0f0c29&stroke=00f7ff&ring=ff00e0&fire=ff00e0&currStreakLabel=00f7ff" width="60%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=gautam1432002&theme=tokyonight&hide_border=true&background=0f0c29&stroke=38bdf8&ring=a855f7&fire=22c55e&currStreakLabel=38bdf8" width="60%"/>
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gautam1432002&theme=tokyo-night&bg_color=0f0c29&color=00f7ff&line=ff00e0&point=ffffff&hide_border=true&area=true" width="90%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=gautam1432002&theme=tokyo-night&bg_color=0f0c29&color=38bdf8&line=a855f7&point=22c55e&hide_border=true&area=true" width="95%"/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff00e0,100:00f7ff&height=3&section=header"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:38bdf8,100:0f0c29&height=3&section=header"/>
 
 ## 〔 TRANSMISSION.LINKS 〕
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/-gautam1432002-0F0C29?style=for-the-badge&logo=github&logoColor=00F7FF)](https://github.com/gautam1432002)
-[![LinkedIn](https://img.shields.io/badge/-Connect-0F0C29?style=for-the-badge&logo=linkedin&logoColor=00F7FF)](https://linkedin.com/)
+[![GitHub](https://img.shields.io/badge/-gautam1432002-0F0C29?style=for-the-badge&logo=github&logoColor=38BDF8)](https://github.com/gautam1432002)
+[![LinkedIn](https://img.shields.io/badge/-gautamverma114-0F0C29?style=for-the-badge&logo=linkedin&logoColor=A855F7)](https://www.linkedin.com/in/gautamverma114)
+[![Email](https://img.shields.io/badge/-Email-0F0C29?style=for-the-badge&logo=gmail&logoColor=22C55E)](mailto:vermagautam637@gmail.com)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=130&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:2e1065,100:38bdf8&height=120&section=footer"/>
