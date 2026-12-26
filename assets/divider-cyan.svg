@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 28" width="100%">
+  <defs>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="8%" stop-color="#38bdf8" stop-opacity="0.95" />
+      <stop offset="48%" stop-color="#a855f7" stop-opacity="1" />
+      <stop offset="85%" stop-color="#6d28d9" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="coreGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0" />
+      <stop offset="10%" stop-color="#bae6fd" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#e9d5ff" stop-opacity="0.95" />
+      <stop offset="85%" stop-color="#a855f7" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.9" />
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="70%" stop-color="#a855f7" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="outerGlow" filterUnits="userSpaceOnUse" x="0" y="0" width="900" height="28">
+      <feGaussianBlur stdDeviation="5.5" />
+    </filter>
+
+    <filter id="midGlow" filterUnits="userSpaceOnUse" x="0" y="0" width="900" height="28">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="lineClip">
+      <rect x="8" y="0" width="884" height="28" />
+    </clipPath>
+  </defs>
+
+  <!-- Wide ambient neon halo -->
+  <rect x="12" y="11" width="876" height="6" rx="3" fill="url(#lineGrad)" filter="url(#outerGlow)">
+    <animate attributeName="opacity" values="0.55;0.95;0.55" dur="4s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Focused glowing neon beam -->
+  <rect x="12" y="12.5" width="876" height="3" rx="1.5" fill="url(#lineGrad)" filter="url(#midGlow)" />
+
+  <!-- Crisp bright inner core -->
+  <rect x="16" y="13.25" width="868" height="1.5" rx="0.75" fill="url(#coreGrad)" opacity="0.85" />
+
+  <!-- Animated traveling energy pulse -->
+  <g clip-path="url(#lineClip)">
+    <rect x="-220" y="11" width="220" height="6" rx="3" fill="url(#pulseGrad)" filter="url(#outerGlow)" opacity="0.95">
+      <animate attributeName="x" from="-220" to="910" dur="4.2s" repeatCount="indefinite" />
+    </rect>
+    <rect x="-220" y="12.5" width="220" height="3" rx="1.5" fill="url(#pulseGrad)" filter="url(#midGlow)">
+      <animate attributeName="x" from="-220" to="910" dur="4.2s" repeatCount="indefinite" />
+    </rect>
+  </g>
+</svg>
