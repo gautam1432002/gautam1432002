@@ -14,7 +14,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,50:a855f7,100:0f0c29&height=3&section=header"/>
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 ## 〔 SYSTEM.PROFILE 〕
 
@@ -22,7 +22,7 @@
   <img src="./assets/terminal.svg" alt="System Profile Terminal" width="100%" />
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:38bdf8,100:0f0c29&height=3&section=header"/>
+<img src="./assets/divider-reverse.svg" alt="" width="100%" />
 
 ## 〔 CONTRIBUTION.GRID 〕 <sub>live // eaten in real time</sub>
 
@@ -33,7 +33,7 @@
   </picture>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,50:a855f7,100:0f0c29&height=3&section=header"/>
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 ## 〔 TECH.STACK 〕
 
@@ -52,7 +52,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:38bdf8,100:0f0c29&height=3&section=header"/>
+<img src="./assets/divider-reverse.svg" alt="" width="100%" />
 
 ## 〔 FEATURED.BUILDS 〕
 
@@ -64,7 +64,7 @@
   **More Builds:** 🎓 **Taarunyam** (`React Native` `Expo` `Django`) • 🛡️ **PhishGuard** (`React` `Flask` `AI Security`) • 📨 **ProReach** (`React Native` `Firebase`)
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,50:a855f7,100:0f0c29&height=3&section=header"/>
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 ## 〔 LIVE.METRICS 〕
 
@@ -83,7 +83,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:38bdf8,100:0f0c29&height=3&section=header"/>
+<img src="./assets/divider-reverse.svg" alt="" width="100%" />
 
 ## 〔 TRANSMISSION.LINKS 〕
 
