@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 265" width="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 176" width="100%" role="img" aria-label="Gautam Verma compact status terminal: Building Foldly Studio and ProReach, open to SDE and Flutter roles">
   <defs>
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#38bdf8">
@@ -13,7 +13,7 @@
       <stop offset="50%" stop-color="#141036" />
       <stop offset="100%" stop-color="#0d1117" />
     </linearGradient>
-    <filter id="glow">
+    <filter id="glow" filterUnits="userSpaceOnUse" x="0" y="0" width="900" height="176">
       <feGaussianBlur stdDeviation="2.5" result="coloredBlur"/>
       <feMerge>
         <feMergeNode in="coloredBlur"/>
@@ -30,34 +30,27 @@
     .green { fill: #22c55e; font-weight: 600; }
     .fade1 { opacity: 0; animation: fadeIn 0.6s ease forwards 0.2s; }
     .fade2 { opacity: 0; animation: fadeIn 0.6s ease forwards 0.8s; }
-    .fade3 { opacity: 0; animation: fadeIn 0.6s ease forwards 1.4s; }
     .cursor { animation: blink 1s step-end infinite; }
     @keyframes fadeIn { to { opacity: 1; } }
     @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
   </style>
 
-  <rect x="6" y="6" width="888" height="253" rx="14" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.8" />
-  <path d="M 6 20 Q 6 6 20 6 L 880 6 Q 894 6 894 20 L 894 42 L 6 42 Z" fill="#1a163f" opacity="0.85" />
-  <line x1="6" y1="42" x2="894" y2="42" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="1" />
-  <circle cx="28" cy="24" r="6" fill="#ff5f56" />
-  <circle cx="48" cy="24" r="6" fill="#ffbd2e" />
-  <circle cx="68" cy="24" r="6" fill="#27c93f" />
-  <text x="450" y="28" text-anchor="middle" class="title">Gautam Verma ~ $ developer</text>
+  <rect x="6" y="6" width="888" height="164" rx="14" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.8" />
+  <path d="M 6 20 Q 6 6 20 6 L 880 6 Q 894 6 894 20 L 894 40 L 6 40 Z" fill="#1a163f" opacity="0.85" />
+  <line x1="6" y1="40" x2="894" y2="40" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="1" />
+  <circle cx="28" cy="23" r="5.5" fill="#ff5f56" />
+  <circle cx="46" cy="23" r="5.5" fill="#ffbd2e" />
+  <circle cx="64" cy="23" r="5.5" fill="#27c93f" />
+  <text x="450" y="27" text-anchor="middle" class="title">Gautam Verma ~ $ developer</text>
 
   <g class="fade1">
-    <text x="28" y="74" class="cmd">$ whoami</text>
-    <text x="28" y="96" class="out">&gt; <tspan class="accent">Gautam Verma</tspan> — Backend Developer × Flutter Engineer × GenAI Explorer</text>
+    <text x="28" y="72" class="cmd">$ whoami</text>
+    <text x="28" y="94" class="out">&gt; <tspan class="accent">Gautam Verma</tspan> — Backend Developer × Flutter Engineer × GenAI Explorer</text>
   </g>
 
   <g class="fade2">
-    <text x="28" y="132" class="cmd">$ cat tech_stack.json</text>
-    <text x="28" y="154" class="out">&gt; { "languages": ["Python", "Java", "Dart", "JavaScript", "C#"],</text>
-    <text x="44" y="176" class="out">"frameworks": ["Flutter", "Django", "Spring Boot", "React", "React Native"] }</text>
-  </g>
-
-  <g class="fade3">
-    <text x="28" y="212" class="cmd">$ system --status</text>
-    <text x="28" y="234" class="out">&gt; <tspan class="green">ONLINE</tspan> • Indore, India • Shipping interfaces from another timeline</text>
-    <rect x="615" y="221" width="9" height="16" fill="#38bdf8" filter="url(#glow)" class="cursor" />
+    <text x="28" y="128" class="cmd">$ system --status</text>
+    <text x="28" y="150" class="out">&gt; <tspan class="green">ONLINE</tspan> • Indore, India • Building Foldly Studio &amp; ProReach · Open to SDE / Flutter roles</text>
+    <rect x="762" y="137" width="8.5" height="15" fill="#38bdf8" filter="url(#glow)" class="cursor" />
   </g>
 </svg>
