@@ -14,6 +14,11 @@
 
 <br/><br/>
 
+<!-- CODE Philosophy (Create · Optimize · Develop · Execute) -->
+<img src="./assets/cc-code-philosophy.svg" alt="CODE philosophy: Create, Optimize, Develop, Execute — Plan, Build, Repeat" width="100%" />
+
+<br/><br/>
+
 <!-- About Me + 2x2 Verified Stats -->
 <img src="./assets/cc-about-stats.svg" alt="About Gautam Verma and verified stats: 2 Internships (Systemic Altruism and OctaNet), 51 Public Repos (49 original), 288+ Contributions last year, 1 Published App (Nexus on Indus App Store)" width="100%" />
 
@@ -34,6 +39,16 @@
 <br/>
 
 <sub><strong>More Builds:</strong> &nbsp;<a href="https://github.com/gautam1432002/TechAPP"><strong>Taarunyam</strong></a> (<code>Expo</code> · <code>Django</code>) &nbsp;·&nbsp; <strong>SyncWave</strong> (<code>Django</code> · <code>Redis</code>) &nbsp;·&nbsp; <strong>ProbablePaper&nbsp;AI</strong> (<code>TinyLlama</code>) &nbsp;·&nbsp; <strong>PhishGuard</strong> (<code>React</code> · <code>Flask</code>)</sub>
+
+<br/><br/>
+
+<!-- Experience & Journey Timeline -->
+<img src="./assets/cc-journey.svg" alt="The journey that shaped me: OctaNet Software (Oct–Nov 2023), Systemic Altruism (Jan–May 2025), B.Tech CSE (2026), and Open to Full-time & Freelance Roles" width="100%" />
+
+<br/><br/>
+
+<!-- Simple 4-Step Engineering Process -->
+<img src="./assets/cc-process.svg" alt="How I Build: 01 Discover, 02 Architect, 03 Build, 04 Launch" width="100%" />
 
 <br/><br/>
 

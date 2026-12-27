@@ -6,8 +6,17 @@
     </linearGradient>
     <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#6d28d9" />
+      <stop offset="60%" stop-color="#8b5cf6" />
       <stop offset="100%" stop-color="#a78bfa" />
     </linearGradient>
+    <linearGradient id="barShimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#e0f2fe" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="skillSweepClip">
+      <rect x="0" y="96" width="900" height="132" />
+    </clipPath>
   </defs>
 
   <style>
@@ -128,5 +137,12 @@
       <rect x="36" y="19" width="208" height="5" rx="2.5" fill="#1c1f3d" />
       <rect x="36" y="19" width="174" height="5" rx="2.5" fill="url(#barGrad)" />
     </g>
+  </g>
+
+  <!-- Subtle calm light glint sweeping across all bars periodically -->
+  <g clip-path="url(#skillSweepClip)" pointer-events="none">
+    <rect x="-120" y="96" width="100" height="132" fill="url(#barShimmer)" opacity="0.28" transform="skewX(-18)">
+      <animate attributeName="x" values="-120; 1050; 1050" keyTimes="0; 0.34; 1" dur="7.5s" repeatCount="indefinite" />
+    </rect>
   </g>
 </svg>

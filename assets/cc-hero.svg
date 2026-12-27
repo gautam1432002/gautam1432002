@@ -129,8 +129,10 @@
     </g>
 
     <!-- RIGHT COLUMN: Signature violet circle + cosmic anime portrait + floating code card -->
-    <!-- Outer soft ring -->
-    <circle cx="622" cy="198" r="140" fill="none" stroke="#8b5cf6" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="4 6" />
+    <!-- Outer soft ring (slow orbital drift) -->
+    <circle cx="622" cy="198" r="140" fill="none" stroke="#8b5cf6" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="6 8">
+      <animateTransform attributeName="transform" type="rotate" from="0 622 198" to="360 622 198" dur="42s" repeatCount="indefinite" />
+    </circle>
     <!-- Vivid purple backdrop halo -->
     <circle cx="622" cy="198" r="131" fill="url(#haloGrad)" />
     <!-- Soft circular cropped portrait from valley-banner -->
