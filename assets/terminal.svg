@@ -1,45 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 162" width="100%" role="img" aria-label="Status terminal: Gautam Verma — Backend Developer, Flutter Engineer, GenAI Explorer. Online in Indore, India, building Foldly Studio and ProReach, open to SDE and Flutter roles.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 166" width="100%" role="img" aria-label="Status terminal: Gautam Verma — Backend Developer, Flutter Engineer, GenAI Explorer. Online in Indore, India, building Foldly Studio and ProReach, open to SDE and Flutter roles.">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0f0c29" />
       <stop offset="100%" stop-color="#11102a" />
     </linearGradient>
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45" />
-      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.45" />
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.3" />
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.5" />
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.35" />
     </linearGradient>
   </defs>
 
   <style>
-    .title { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; fill: #94a3b8; letter-spacing: 0.3px; }
-    .cmd { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13px; font-weight: 700; fill: #38bdf8; }
-    .out { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13px; fill: #e2e8f0; }
+    .title { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12.5px; fill: #94a3b8; letter-spacing: 0.3px; }
+    .cmd { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13.5px; font-weight: 700; fill: #38bdf8; }
+    .out { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13.5px; fill: #e2e8f0; }
     .accent { fill: #c4b5fd; font-weight: 600; }
     .green { fill: #22c55e; font-weight: 600; }
     .cursor { animation: blink 1.1s step-end infinite; }
+    .pulse { animation: breathe 2.4s ease-in-out infinite; }
     @keyframes blink { 0%, 100% { opacity: 0.9; } 50% { opacity: 0; } }
+    @keyframes breathe { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
   </style>
 
   <!-- Refined dark glass frame -->
-  <rect x="4" y="4" width="892" height="154" rx="12" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.2" />
+  <rect x="4" y="4" width="892" height="158" rx="12" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.2" />
 
   <!-- Quiet macOS header bar -->
-  <path d="M 4 16 Q 4 4 16 4 L 884 4 Q 896 4 896 16 L 896 36 L 4 36 Z" fill="#17143a" />
-  <line x1="4" y1="36" x2="896" y2="36" stroke="#38bdf8" stroke-opacity="0.14" stroke-width="1" />
-  <circle cx="24" cy="20" r="4.5" fill="#ff5f56" opacity="0.85" />
-  <circle cx="40" cy="20" r="4.5" fill="#ffbd2e" opacity="0.85" />
-  <circle cx="56" cy="20" r="4.5" fill="#27c93f" opacity="0.85" />
-  <text x="450" y="24" text-anchor="middle" class="title">gautam@indore ~ developer</text>
+  <path d="M 4 16 Q 4 4 16 4 L 884 4 Q 896 4 896 16 L 896 38 L 4 38 Z" fill="#17143a" />
+  <line x1="4" y1="38" x2="896" y2="38" stroke="#38bdf8" stroke-opacity="0.14" stroke-width="1" />
+  <circle cx="24" cy="21" r="4.8" fill="#ff5f56" opacity="0.85" />
+  <circle cx="41" cy="21" r="4.8" fill="#ffbd2e" opacity="0.85" />
+  <circle cx="58" cy="21" r="4.8" fill="#27c93f" opacity="0.85" />
+  <text x="450" y="25" text-anchor="middle" class="title">gautam@indore ~ developer</text>
 
   <!-- Line 1: whoami -->
-  <text x="28" y="68" class="cmd">$ whoami</text>
-  <text x="28" y="89" class="out">&gt; <tspan class="accent">Gautam Verma</tspan> — Backend Developer · Flutter Engineer · GenAI Explorer</text>
+  <text x="28" y="70" class="cmd">$ whoami</text>
+  <text x="28" y="92" class="out">&gt; <tspan class="accent">Gautam Verma</tspan> — Backend Developer · Flutter Engineer · GenAI Explorer</text>
 
-  <!-- Line 2: status -->
-  <text x="28" y="120" class="cmd">$ system --status</text>
-  <circle cx="46" cy="137" r="3.2" fill="#22c55e">
-    <animate attributeName="opacity" values="0.5;1;0.5" dur="2.6s" repeatCount="indefinite" />
-  </circle>
-  <text x="28" y="141" class="out">&gt;   <tspan class="green">ONLINE</tspan> · Indore, India · Building Foldly Studio &amp; ProReach · Open to SDE / Flutter roles <tspan fill="#38bdf8" class="cursor">▌</tspan></text>
+  <!-- Line 2: status (100% inline symbols — zero drift on any font/OS) -->
+  <text x="28" y="124" class="cmd">$ system --status</text>
+  <text x="28" y="146" class="out">&gt; <tspan fill="#22c55e" class="pulse">●</tspan> <tspan class="green">ONLINE</tspan> · Indore, India · Building Foldly Studio &amp; ProReach · Open to SDE / Flutter roles <tspan fill="#38bdf8" class="cursor">▌</tspan></text>
 </svg>
