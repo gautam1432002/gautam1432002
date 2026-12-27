@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" width="100%" role="img" aria-label="Featured Work — Digital experiences that make an impact. Explore all projects on GitHub.">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a14" />
+      <stop offset="55%" stop-color="#0b1024" />
+      <stop offset="100%" stop-color="#080b18" />
+    </linearGradient>
+    <linearGradient id="silkWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.0" />
+      <stop offset="35%" stop-color="#38bdf8" stop-opacity="0.16" />
+      <stop offset="68%" stop-color="#8b5cf6" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.0" />
+    </linearGradient>
+    <linearGradient id="accentIt" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60a5fa" />
+      <stop offset="100%" stop-color="#a78bfa" />
+    </linearGradient>
+    <clipPath id="clip">
+      <rect x="2" y="2" width="896" height="116" rx="16" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .eyebrow { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 9.8px; font-weight: 700; fill: #60a5fa; letter-spacing: 1.8px; }
+    .h2 { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 27px; font-weight: 800; fill: #f8fafc; letter-spacing: -0.6px; }
+    .it { font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-weight: 400; }
+    .desc { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 12px; fill: #94a3b8; }
+    .btnTxt { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 11.5px; font-weight: 600; fill: #f1f5f9; }
+  </style>
+
+  <rect x="2" y="2" width="896" height="116" rx="16" fill="url(#bgGrad)" stroke="#1e2747" stroke-width="1.2" />
+
+  <g clip-path="url(#clip)">
+    <!-- Subtle flowing silk blue-violet wave (nod to reference backdrop) -->
+    <path d="M -20 92 C 180 42 360 128 580 72 C 740 32 840 94 920 68 L 920 130 L -20 130 Z" fill="url(#silkWave)" />
+    <path d="M -20 100 C 210 58 390 122 610 82 C 760 54 845 102 920 80" fill="none" stroke="#60a5fa" stroke-opacity="0.22" stroke-width="1.1" />
+
+    <!-- Left Editorial Headline -->
+    <text x="38" y="34" class="eyebrow">FEATURED PROJECTS</text>
+    <text x="38" y="67" class="h2">Digital experiences</text>
+    <text x="38" y="98" class="h2">that make an <tspan class="it" fill="url(#accentIt)">impact.</tspan></text>
+
+    <!-- Right concise copy + Explore All pill -->
+    <text x="862" y="47" text-anchor="end" class="desc">Crafted products across Flutter, real-time backends &amp; AI.</text>
+    <g transform="translate(696, 62)">
+      <rect width="166" height="34" rx="17" fill="#0f152a" stroke="#33417a" stroke-width="1.1" />
+      <text x="72" y="21" text-anchor="middle" class="btnTxt">Explore All Repos</text>
+      <circle cx="147" cy="17" r="10.5" fill="#1b2548" />
+      <text x="147" y="21" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#60a5fa">→</text>
+    </g>
+  </g>
+</svg>

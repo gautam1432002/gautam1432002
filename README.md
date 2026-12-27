@@ -29,16 +29,16 @@
 
 <br/><br/>
 
-<!-- Featured Projects: 01 / 02 / 03 Showcase Row -->
-<sub><strong>FEATURED PROJECTS</strong></sub>
+<!-- Featured Projects: Editorial Header + 4-Card Tilted Showcase Row -->
+<a href="https://github.com/gautam1432002?tab=repositories">
+  <img src="./assets/cc-projects-header.svg" alt="Featured Projects — Digital experiences that make an impact. Explore all repos on GitHub." width="100%" />
+</a>
 
-### Some of My Recent Work
-
-<a href="https://github.com/gautam1432002/Naxus-Flutter-App"><img src="./assets/cc-proj-01-nexus.svg" alt="01 Nexus — Glassmorphic Flutter planetary dashboard published on Indus App Store" width="32%" /></a>&nbsp;<a href="https://github.com/gautam1432002/CricBoard-AI"><img src="./assets/cc-proj-02-cricflow.svg" alt="02 CricFlow AI — Live IPL AI agent-workflow Kanban dashboard" width="32%" /></a>&nbsp;<a href="https://github.com/gautam1432002/Job-Email-App"><img src="./assets/cc-proj-03-proreach.svg" alt="03 ProReach — Mobile job-email automation built with Expo, Django, and Google Gemini" width="32%" /></a>
+<a href="https://github.com/gautam1432002/Naxus-Flutter-App"><img src="./assets/showcase-nexus.svg" alt="Nexus — Glassmorphic Flutter planetary dashboard published on Indus App Store" width="24%" /></a>&nbsp;<a href="https://github.com/gautam1432002/CricBoard-AI"><img src="./assets/showcase-cricflow.svg" alt="CricFlow AI — Live IPL AI agent-workflow Kanban dashboard" width="24%" /></a>&nbsp;<a href="https://github.com/gautam1432002/Job-Email-App"><img src="./assets/showcase-proreach.svg" alt="ProReach — Mobile job-email automation built with Expo, Django, and Google Gemini" width="24%" /></a>&nbsp;<a href="https://github.com/gautam1432002/TechAPP"><img src="./assets/showcase-taarunyam.svg" alt="Taarunyam — Campus event mobile app built with React Native, Expo, and Django" width="24%" /></a>
 
 <br/>
 
-<sub><strong>More Builds:</strong> &nbsp;<a href="https://github.com/gautam1432002/TechAPP"><strong>Taarunyam</strong></a> (<code>Expo</code> · <code>Django</code>) &nbsp;·&nbsp; <strong>SyncWave</strong> (<code>Django</code> · <code>Redis</code>) &nbsp;·&nbsp; <strong>ProbablePaper&nbsp;AI</strong> (<code>TinyLlama</code>) &nbsp;·&nbsp; <strong>PhishGuard</strong> (<code>React</code> · <code>Flask</code>)</sub>
+<sub><strong>More Builds:</strong> &nbsp;<strong>SyncWave</strong> (<code>Django</code> · <code>Redis</code>) &nbsp;·&nbsp; <strong>ProbablePaper&nbsp;AI</strong> (<code>TinyLlama</code>) &nbsp;·&nbsp; <strong>PhishGuard</strong> (<code>React</code> · <code>Flask</code>)</sub>
 
 <br/><br/>
 

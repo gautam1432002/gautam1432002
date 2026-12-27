@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214 328" width="100%" role="img" aria-label="Nexus — Glassmorphic Flutter planetary dashboard published on Indus App Store. Flutter, Dart, APIs.">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0b1022" />
+      <stop offset="52%" stop-color="#090c1a" />
+      <stop offset="100%" stop-color="#0d1122" />
+    </linearGradient>
+    <radialGradient id="topGlow" cx="50%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34" />
+      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#090c1a" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="planet" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#bae6fd" />
+      <stop offset="48%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </radialGradient>
+    <linearGradient id="screenGlint" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#e0f2fe" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="210" height="324" rx="18" />
+    </clipPath>
+    <clipPath id="phoneClip">
+      <rect x="0" y="0" width="96" height="162" rx="14" />
+    </clipPath>
+    <filter id="drop" filterUnits="userSpaceOnUse" x="0" y="0" width="214" height="220">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#000000" flood-opacity="0.65" />
+    </filter>
+  </defs>
+
+  <style>
+    .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16.5px; font-weight: 800; fill: #f8fafc; letter-spacing: -0.3px; }
+    .desc { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 10.6px; fill: #94a3b8; }
+    .chip { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 8.8px; font-weight: 600; fill: #cbd5e1; }
+    .cta { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 10px; font-weight: 600; fill: #60a5fa; }
+  </style>
+
+  <!-- Outer card frame -->
+  <rect x="2" y="2" width="210" height="324" rx="18" fill="url(#cardBg)" stroke="#232c52" stroke-width="1.2" />
+
+  <g clip-path="url(#cardClip)">
+    <!-- Atmospheric top backlight -->
+    <rect x="2" y="2" width="210" height="205" fill="url(#topGlow)">
+      <animate attributeName="opacity" values="0.75;1;0.75" dur="5.2s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Back mini card peeking (layered depth like Fintra!) -->
+    <g transform="translate(22, 46) rotate(-9)" opacity="0.92" filter="url(#drop)">
+      <rect width="84" height="140" rx="12" fill="#131936" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1" />
+      <text x="10" y="22" font-family="ui-monospace, monospace" font-size="6.5" fill="#7dd3fc">ISS LIVE</text>
+      <circle cx="42" cy="64" r="22" fill="none" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="3 2" />
+      <circle cx="42" cy="64" r="10" fill="#1e3a8a" />
+      <circle cx="62" cy="54" r="2.8" fill="#38bdf8" />
+      <rect x="10" y="102" width="64" height="6" rx="3" fill="#38bdf8" opacity="0.28" />
+      <rect x="10" y="114" width="44" height="5" rx="2.5" fill="#94a3b8" opacity="0.25" />
+    </g>
+
+    <!-- Foreground tilted smartphone showcase -->
+    <g transform="translate(82, 22) rotate(5)" filter="url(#drop)">
+      <rect width="98" height="164" rx="15" fill="#0f172a" stroke="#475569" stroke-width="1.3" />
+      <g clip-path="url(#phoneClip)" transform="translate(1, 1)">
+        <rect width="96" height="162" fill="#070d20" />
+        <!-- Notch -->
+        <rect x="33" y="5" width="30" height="4" rx="2" fill="#1e293b" />
+        <!-- Space sky -->
+        <circle cx="16" cy="24" r="0.9" fill="#e0f2fe" />
+        <circle cx="76" cy="30" r="1.1" fill="#c4b5fd" />
+        <circle cx="64" cy="18" r="0.8" fill="#ffffff" />
+        <!-- Planet hero -->
+        <ellipse cx="48" cy="60" rx="34" ry="10" transform="rotate(-14 48 60)" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="3 2" />
+        <circle cx="48" cy="60" r="19" fill="url(#planet)" />
+        <circle cx="78" cy="52" r="2.6" fill="#7dd3fc">
+          <animate attributeName="opacity" values="0.45;1;0.45" dur="2.2s" repeatCount="indefinite" />
+        </circle>
+        <!-- App mini cards -->
+        <rect x="9" y="92" width="78" height="26" rx="6" fill="#111a36" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="0.7" />
+        <text x="16" y="103" font-family="ui-monospace, monospace" font-size="6" fill="#38bdf8">NASA APOD</text>
+        <text x="16" y="112" font-family="-apple-system, sans-serif" font-size="6.8" font-weight="600" fill="#f1f5f9">Daily Nebula</text>
+
+        <rect x="9" y="123" width="78" height="26" rx="6" fill="#111a36" stroke="#22c55e" stroke-opacity="0.35" stroke-width="0.7" />
+        <text x="16" y="134" font-family="ui-monospace, monospace" font-size="6" fill="#22c55e">● INDUS STORE</text>
+        <text x="16" y="143" font-family="-apple-system, sans-serif" font-size="6.8" font-weight="600" fill="#f1f5f9">Meteo · Wiki</text>
+
+        <!-- Subtle sweeping glass glint -->
+        <rect x="-80" y="-20" width="52" height="220" fill="url(#screenGlint)" transform="skewX(-18)">
+          <animate attributeName="x" values="-80; 150; 150" keyTimes="0; 0.28; 1" dur="8s" repeatCount="indefinite" />
+        </rect>
+      </g>
+    </g>
+
+    <!-- Lower dark panel gradient fade -->
+    <rect x="2" y="182" width="210" height="144" fill="url(#cardBg)" opacity="0.96" />
+    <line x1="18" y1="188" x2="196" y2="188" stroke="#38bdf8" stroke-opacity="0.18" stroke-width="0.8" />
+
+    <!-- Card copy -->
+    <text x="18" y="216" class="title">Nexus</text>
+    <text x="18" y="237" class="desc">Glassmorphic Flutter planetary</text>
+    <text x="18" y="252" class="desc">dashboard live on Indus Store.</text>
+
+    <!-- Rounded pill tags -->
+    <rect x="18"  y="269" width="49" height="20" rx="10" fill="#121830" stroke="#28345e" stroke-width="0.9" />
+    <text x="42.5" y="282" text-anchor="middle" class="chip">Flutter</text>
+    <rect x="72"  y="269" width="38" height="20" rx="10" fill="#121830" stroke="#28345e" stroke-width="0.9" />
+    <text x="91" y="282" text-anchor="middle" class="chip">Dart</text>
+    <rect x="115" y="269" width="42" height="20" rx="10" fill="#121830" stroke="#28345e" stroke-width="0.9" />
+    <text x="136" y="282" text-anchor="middle" class="chip">APIs</text>
+
+    <text x="18" y="310" class="cta">View Repo →</text>
+    <circle cx="192" cy="306" r="3" fill="#22c55e">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+  </g>
+</svg>
