@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 56" width="100%" role="img" aria-label="Scrolling showcase of projects: Nexus, SyncWave, ProbablePaper AI, CricFlow AI, Taarunyam, PhishGuard, ProReach, and Foldly Studio">
+  <defs>
+    <linearGradient id="edgeFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="8%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="92%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </linearGradient>
+    <mask id="fadeMask">
+      <rect x="0" y="0" width="900" height="56" fill="url(#edgeFade)" />
+    </mask>
+    <linearGradient id="pillBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#151138" />
+      <stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+    <filter id="dotGlow" filterUnits="userSpaceOnUse" x="-10" y="-10" width="3300" height="76">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <!-- Single exact cycle width = 1620px (uniform 18px gap between every pill) -->
+    <g id="marqueeRow">
+      <!-- 1: Nexus · Flutter (w=160, x=0) -->
+      <g transform="translate(0, 11)">
+        <rect width="160" height="34" rx="17" fill="url(#pillBg)" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.2" />
+        <circle cx="18" cy="17" r="4" fill="#38bdf8" filter="url(#dotGlow)" />
+        <text x="31" y="21" class="lbl">Nexus <tspan class="dim">· Flutter</tspan></text>
+      </g>
+      <!-- 2: SyncWave · Django (w=174, x=178) -->
+      <g transform="translate(178, 11)">
+        <rect width="174" height="34" rx="17" fill="url(#pillBg)" stroke="#a855f7" stroke-opacity="0.45" stroke-width="1.2" />
+        <circle cx="18" cy="17" r="4" fill="#a855f7" filter="url(#dotGlow)" />
+        <text x="31" y="21" class="lbl">SyncWave <tspan class="dim">· Django</tspan></text>
+      </g>
+      <!-- 3: ProbablePaper AI · LLM (w=212, x=370) -->
+      <g transform="translate(370, 11)">
+        <rect width="212" height="34" rx="17" fill="url(#pillBg)" stroke="#22c55e" stroke-opacity="0.45" stroke-width="1.2" />
+        <circle cx="18" cy="17" r="4" fill="#22c55e" filter="url(#dotGlow)" />
+        <text x="31" y="21" class="lbl">ProbablePaper AI <tspan class="dim">· LLM</tspan></text>
+      </g>
+      <!-- 4: CricFlow AI · React (w=186, x=600) -->
+      <g transform="translate(600, 11)">
+        <rect width="186" height="34" rx="17" fill="url(#pillBg)" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.2" />
+        <circle cx="18" cy="17" r="4" fill="#38bdf8" filter="url(#dotGlow)" />
+        <text x="31" y="21" class="lbl">CricFlow AI <tspan class="dim">· React</tspan></text>
+      </g>
+      <!-- 5: Taarunyam · Expo (w=168, x=804) -->
+      <g transform="translate(804, 11)">
+        <rect width="168" height="34" rx="17" fill="url(#pillBg)" stroke="#a855f7" stroke-opacity="0.45" stroke-width="1.2" />
+        <circle cx="18" cy="17" r="4" fill="#a855f7" filter="url(#dotGlow)" />
+        <text x="31" y="21" class="lbl">Taarunyam <tspan class="dim">· Expo</tspan></text>
+      </g>
+      <!-- 6: PhishGuard · Flask (w=182, x=990) -->
+      <g transform="translate(990, 11)">
+        <rect width="182" height="34" rx="17" fill="url(#pillBg)" stroke="#22c55e" stroke-opacity="0.45" stroke-width="1.2" />
+        <circle cx="18" cy="17" r="4" fill="#22c55e" filter="url(#dotGlow)" />
+        <text x="31" y="21" class="lbl">PhishGuard <tspan class="dim">· Flask</tspan></text>
+      </g>
+      <!-- 7: ProReach · Firebase (w=188, x=1190) -->
+      <g transform="translate(1190, 11)">
+        <rect width="188" height="34" rx="17" fill="url(#pillBg)" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.2" />
+        <circle cx="18" cy="17" r="4" fill="#38bdf8" filter="url(#dotGlow)" />
+        <text x="31" y="21" class="lbl">ProReach <tspan class="dim">· Firebase</tspan></text>
+      </g>
+      <!-- 8: Foldly Studio · New (w=194, x=1396) -->
+      <g transform="translate(1396, 11)">
+        <rect width="194" height="34" rx="17" fill="url(#pillBg)" stroke="#22c55e" stroke-opacity="0.55" stroke-width="1.2" />
+        <circle cx="18" cy="17" r="4" fill="#22c55e" filter="url(#dotGlow)">
+          <animate attributeName="opacity" values="0.45;1;0.45" dur="1.6s" repeatCount="indefinite" />
+        </circle>
+        <text x="31" y="21" class="lbl">Foldly Studio <tspan class="dim">· New</tspan></text>
+      </g>
+    </g>
+  </defs>
+
+  <style>
+    .lbl { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; font-weight: 700; fill: #f1f5f9; }
+    .dim { font-weight: 500; fill: #94a3b8; }
+  </style>
+
+  <!-- Subtle rail line behind moving pills -->
+  <line x1="20" y1="28" x2="880" y2="28" stroke="#38bdf8" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="4 6" />
+
+  <!-- Seamless scrolling marquee (2 identical rows of width 1608px: 1396 + 194 + 18 = 1608) -->
+  <g mask="url(#fadeMask)">
+    <g>
+      <use href="#marqueeRow" x="0" y="0" />
+      <use href="#marqueeRow" x="1608" y="0" />
+      <animateTransform attributeName="transform" type="translate" from="0,0" to="-1608,0" dur="28s" repeatCount="indefinite" />
+    </g>
+  </g>
+</svg>

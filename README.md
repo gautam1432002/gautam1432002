@@ -40,7 +40,11 @@ I build Flutter apps and Django/Spring Boot backends with AI features.
     <img src="./assets/cricflow.svg" alt="CricFlow AI — Live IPL Agent-Workflow Dashboard built with React, Framer Motion, Tailwind, and GenAI" width="410" />
   </a>
 
-  <br/><br/>
+  <br/>
+
+  <img src="./assets/projects-marquee.svg" alt="Scrolling project showcase: Nexus, SyncWave, ProbablePaper AI, CricFlow AI, Taarunyam, PhishGuard, ProReach, and Foldly Studio" width="100%" />
+
+  <br/>
 
   **More Builds:** 🎓 [**Taarunyam**](https://github.com/gautam1432002/TechAPP) (`React Native` `Expo` `Django`) • 🛡️ **PhishGuard** (`React` `Flask` `AI Security`) • 📨 [**ProReach**](https://github.com/gautam1432002/Job-Email-App) (`React Native` `Firebase`)
 </div>
@@ -48,6 +52,12 @@ I build Flutter apps and Django/Spring Boot backends with AI features.
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,50:a855f7,100:0f0c29&height=3&section=header" alt="" />
 
 ## 〔 EXPERIENCE 〕
+
+<div align="center">
+  <img src="./assets/career-timeline.svg" alt="Animated career timeline showing OctaNet Software Services (Oct–Nov 2023), Systemic Altruism (Jan–May 2025), B.Tech CSE (2026), and currently open to full-time and freelance roles" width="100%" />
+</div>
+
+<br/>
 
 - **Backend Developer Intern · Systemic Altruism** *(Jan 2025 – May 2025)*
   - Developed and maintained RESTful APIs using Java, JDBC, and MySQL.

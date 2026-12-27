@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 108" width="100%" role="img" aria-label="Career timeline: OctaNet Software Services (Oct–Nov 2023), Systemic Altruism (Jan–May 2025), B.Tech CSE (2026), and currently open to roles">
+  <defs>
+    <linearGradient id="trackGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#22c55e" />
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f0c29" />
+      <stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+    <filter id="glow" filterUnits="userSpaceOnUse" x="0" y="0" width="900" height="108">
+      <feGaussianBlur stdDeviation="2.4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="trackClip">
+      <rect x="96" y="42" width="708" height="24" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .date { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; fill: #94a3b8; }
+    .role { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 13.5px; font-weight: 700; fill: #f8fafc; }
+    .org  { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 11.5px; fill: #cbd5e1; }
+  </style>
+
+  <!-- Subtle dark glass container -->
+  <rect x="6" y="6" width="888" height="96" rx="14" fill="url(#bgGrad)" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.2" />
+
+  <!-- Track base -->
+  <rect x="96" y="52" width="708" height="4" rx="2" fill="url(#trackGrad)" opacity="0.45" />
+
+  <!-- Animated energy pulse moving along track -->
+  <g clip-path="url(#trackClip)">
+    <rect x="0" y="51" width="120" height="6" rx="3" fill="url(#pulseGrad)" filter="url(#glow)">
+      <animate attributeName="x" from="-24" to="804" dur="3.8s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <!-- Node 1: OctaNet (Oct-Nov 2023) -->
+  <g transform="translate(110, 54)">
+    <circle r="8" fill="#0f0c29" stroke="#a855f7" stroke-width="2.5" filter="url(#glow)" />
+    <circle r="3.2" fill="#a855f7" />
+    <text y="-18" text-anchor="middle" class="date">Oct – Nov 2023</text>
+    <text y="24" text-anchor="middle" class="role">OctaNet</text>
+    <text y="40" text-anchor="middle" class="org">Java Web Intern</text>
+  </g>
+
+  <!-- Node 2: Systemic Altruism (Jan-May 2025) -->
+  <g transform="translate(340, 54)">
+    <circle r="8" fill="#0f0c29" stroke="#38bdf8" stroke-width="2.5" filter="url(#glow)" />
+    <circle r="3.2" fill="#38bdf8" />
+    <text y="-18" text-anchor="middle" class="date">Jan – May 2025</text>
+    <text y="24" text-anchor="middle" class="role">Systemic Altruism</text>
+    <text y="40" text-anchor="middle" class="org">Backend Intern</text>
+  </g>
+
+  <!-- Node 3: B.Tech CSE (2026) -->
+  <g transform="translate(570, 54)">
+    <circle r="8" fill="#0f0c29" stroke="#c084fc" stroke-width="2.5" filter="url(#glow)" />
+    <circle r="3.2" fill="#c084fc" />
+    <text y="-18" text-anchor="middle" class="date">2026</text>
+    <text y="24" text-anchor="middle" class="role">B.Tech CSE</text>
+    <text y="40" text-anchor="middle" class="org">Graduation</text>
+  </g>
+
+  <!-- Node 4: NOW - Open to Roles -->
+  <g transform="translate(790, 54)">
+    <circle r="8" fill="none" stroke="#22c55e" stroke-width="1.8">
+      <animate attributeName="r" values="8;18" dur="2.1s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.85;0" dur="2.1s" repeatCount="indefinite" />
+    </circle>
+    <circle r="8.5" fill="#0f0c29" stroke="#22c55e" stroke-width="2.5" filter="url(#glow)" />
+    <circle r="3.6" fill="#22c55e" />
+    <text y="-18" text-anchor="middle" class="date" style="fill:#22c55e;font-weight:700;">NOW</text>
+    <text y="24" text-anchor="middle" class="role">Open to Roles</text>
+    <text y="40" text-anchor="middle" class="org">Full-time &amp; Freelance</text>
+  </g>
+</svg>
