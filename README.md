@@ -4,18 +4,15 @@
 
 <br/>
 
-<a href="https://git.io/typing-svg">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Gautam+Verma+~+%24+developer;Backend+Developer+%C2%B7+Flutter+Engineer+%C2%B7+GenAI;Building+Glassmorphic+UIs+%26+Scalable+Systems" />
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=4F46E5&center=true&vCenter=true&width=680&lines=Gautam+Verma+~+%24+developer;Backend+Developer+%C2%B7+Flutter+Engineer+%C2%B7+GenAI;Building+Glassmorphic+UIs+%26+Scalable+Systems" alt="Animated typing intro: Gautam Verma — Backend Developer, Flutter Engineer, and GenAI" width="100%" />
-  </picture>
-</a>
+<img src="./assets/hero-intro.svg" alt="Gautam Verma — Backend Developer, Flutter Engineer, GenAI. B.Tech CSE 2026, open to full-time roles and freelance work." width="100%" />
 
-**B.Tech CSE 2026 · Open to full-time roles and freelance work**
+<br/>
 
-I build Flutter apps and Django/Spring Boot backends with AI features.
-
-[vermagautam637@gmail.com](mailto:vermagautam637@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/gautamverma114) &nbsp;·&nbsp; [Portfolio](https://gautam-verma-portfolio.vercel.app)
+<a href="mailto:vermagautam637@gmail.com"><img src="./assets/btn-hero-email.svg" alt="Email: vermagautam637@gmail.com" height="38" /></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/gautamverma114"><img src="./assets/btn-linkedin.svg" alt="LinkedIn: gautamverma114" height="38" /></a>
+&nbsp;
+<a href="https://gautam-verma-portfolio.vercel.app"><img src="./assets/btn-portfolio.svg" alt="Portfolio: gautam-verma-portfolio.vercel.app" height="38" /></a>
 
 </div>
 

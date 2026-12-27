@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 156" width="100%" role="img" aria-label="Gautam Verma — Backend Developer, Flutter Engineer, GenAI. B.Tech CSE 2026, open to full-time roles and freelance work. I build Flutter apps and Django/Spring Boot backends with AI features.">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f0c29" />
+      <stop offset="50%" stop-color="#131034" />
+      <stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+
+    <radialGradient id="topGlow" cx="50%" cy="0%" r="55%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.22" />
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#0f0c29" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.35" />
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#e0f2fe" />
+      <stop offset="100%" stop-color="#e9d5ff" />
+    </linearGradient>
+
+    <linearGradient id="roleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+
+    <linearGradient id="ruleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="cardClip">
+      <rect x="4" y="4" width="892" height="148" rx="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .pill { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 9.8px; font-weight: 600; fill: #86efac; letter-spacing: 1.1px; }
+    .name { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 33px; font-weight: 800; letter-spacing: -0.6px; }
+    .role { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13.5px; font-weight: 600; letter-spacing: 0.4px; }
+    .bio  { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 13px; fill: #cbd5e1; letter-spacing: 0.1px; }
+    .pulse { animation: breathe 2.4s ease-in-out infinite; }
+    @keyframes breathe { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
+    @keyframes twinkle { 0%, 100% { opacity: 0.18; } 50% { opacity: 0.72; } }
+    .s1 { animation: twinkle 3.8s ease-in-out infinite; }
+    .s2 { animation: twinkle 4.6s ease-in-out infinite 1.2s; }
+    .s3 { animation: twinkle 4.1s ease-in-out infinite 0.5s; }
+  </style>
+
+  <!-- Card surface -->
+  <rect x="4" y="4" width="892" height="148" rx="14" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.2" />
+
+  <g clip-path="url(#cardClip)">
+    <!-- Soft ambient cosmic spotlight from top center -->
+    <rect x="4" y="4" width="892" height="148" fill="url(#topGlow)" />
+
+    <!-- Subtle starlight specks in far corners (connects visually to valley banner above) -->
+    <circle cx="52" cy="34" r="1.2" fill="#e0f2fe" class="s1" />
+    <circle cx="114" cy="118" r="1" fill="#c4b5fd" class="s2" />
+    <circle cx="848" cy="40" r="1.3" fill="#e0f2fe" class="s3" />
+    <circle cx="792" cy="122" r="1" fill="#bae6fd" class="s1" />
+    <circle cx="82" cy="86" r="0.9" fill="#f3e8ff" class="s2" />
+    <circle cx="824" cy="88" r="0.9" fill="#c4b5fd" class="s3" />
+
+    <!-- Availability pill -->
+    <rect x="314" y="18" width="272" height="23" rx="11.5" fill="#10241d" stroke="#22c55e" stroke-opacity="0.4" stroke-width="1" />
+    <text x="450" y="33" text-anchor="middle" class="pill"><tspan fill="#22c55e" class="pulse">●</tspan>  OPEN TO FULL-TIME &amp; FREELANCE</text>
+
+    <!-- Primary name -->
+    <text x="450" y="77" text-anchor="middle" class="name" fill="url(#nameGrad)">Gautam Verma</text>
+
+    <!-- Role discipline line -->
+    <text x="450" y="102" text-anchor="middle" class="role" fill="url(#roleGrad)">Backend Developer  ·  Flutter Engineer  ·  GenAI</text>
+
+    <!-- Tapered hairline rule -->
+    <line x1="250" y1="115" x2="650" y2="115" stroke="url(#ruleGrad)" stroke-width="1" />
+
+    <!-- Crisp value prop -->
+    <text x="450" y="136" text-anchor="middle" class="bio">B.Tech CSE 2026  ·  I build Flutter apps and Django / Spring Boot backends with AI features.</text>
+  </g>
+</svg>
