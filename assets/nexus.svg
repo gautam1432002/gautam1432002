@@ -1,116 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 218" width="100%" role="img" aria-label="Nexus — Planetary Dashboard Flutter App published on Indus App Store">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 442 192" width="100%" role="img" aria-label="Nexus — Planetary Dashboard Flutter App published on Indus App Store">
   <defs>
     <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#110e2e" />
-      <stop offset="60%" stop-color="#130f35" />
+      <stop offset="0%" stop-color="#110e2c" />
       <stop offset="100%" stop-color="#0d1117" />
     </linearGradient>
-    <linearGradient id="borderBase" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45" />
-      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.45" />
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.2" />
     </linearGradient>
-    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8" />
-      <stop offset="50%" stop-color="#a855f7" />
-      <stop offset="100%" stop-color="#22c55e" />
-    </linearGradient>
-    <radialGradient id="planetGrad" cx="35%" cy="30%" r="70%">
-      <stop offset="0%" stop-color="#7dd3fc" />
-      <stop offset="55%" stop-color="#6366f1" />
-      <stop offset="100%" stop-color="#1e1b4b" />
-    </radialGradient>
-    <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
-      <stop offset="50%" stop-color="#7dd3fc" stop-opacity="0.09" />
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
-    </linearGradient>
-    <clipPath id="cardClip">
-      <rect width="434" height="192" rx="14" />
-    </clipPath>
-    <filter id="glow" filterUnits="userSpaceOnUse" x="-10" y="-10" width="454" height="212">
-      <feGaussianBlur stdDeviation="2.2" result="blur" />
-      <feMerge>
-        <feMergeNode in="blur" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
-    <path id="orbitPath" d="M 358,64 A 34,11 -16 1,1 426,64 A 34,11 -16 1,1 358,64" />
   </defs>
 
   <style>
-    .file { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; fill: #94a3b8; }
-    .h3 { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 19px; font-weight: 700; fill: #f8fafc; }
-    .sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 12px; font-weight: 600; fill: #38bdf8; }
-    .desc { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 12.5px; fill: #cbd5e1; }
-    .tagBg { fill: #1e1b4b; stroke: #38bdf8; stroke-opacity: 0.4; stroke-width: 1; }
-    .tagTxt { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10.5px; fill: #e0f2fe; }
-    .status { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 9.5px; font-weight: 600; fill: #22c55e; letter-spacing: 0.5px; }
-    .cta { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; font-weight: 600; fill: #38bdf8; }
+    .file { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10.5px; fill: #64748b; }
+    .h3 { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 18px; font-weight: 700; fill: #f8fafc; letter-spacing: -0.2px; }
+    .sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 12px; font-weight: 500; fill: #38bdf8; }
+    .desc { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 12.2px; fill: #cbd5e1; }
+    .tagBg { fill: #18143a; stroke: #3b356e; stroke-width: 1; }
+    .tagTxt { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; fill: #e2e8f0; }
+    .meta { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; fill: #94a3b8; }
+    .link { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; font-weight: 600; fill: #38bdf8; }
   </style>
 
-  <!-- Floating card wrapper -->
-  <g transform="translate(13, 13)">
-    <animateTransform attributeName="transform" type="translate" values="13,9; 13,17; 13,9" dur="5.2s" repeatCount="indefinite" />
+  <g transform="translate(4, 4)">
+    <rect width="434" height="184" rx="12" fill="url(#cardBg)" stroke="#322c5c" stroke-width="1.2" />
+    <path d="M 0 12 Q 0 0 12 0 L 422 0 Q 434 0 434 12 L 434 30 L 0 30 Z" fill="#17143a" />
+    <line x1="0" y1="30" x2="434" y2="30" stroke="url(#accentLine)" stroke-width="1" />
+    <circle cx="18" cy="15" r="4" fill="#ff5f56" opacity="0.82" />
+    <circle cx="32" cy="15" r="4" fill="#ffbd2e" opacity="0.82" />
+    <circle cx="46" cy="15" r="4" fill="#27c93f" opacity="0.82" />
+    <text x="416" y="19" text-anchor="end" class="file">nexus.dart</text>
 
-    <rect width="434" height="192" rx="14" fill="url(#cardBg)" stroke="url(#borderBase)" stroke-width="1.4" />
+    <text x="22" y="59" class="h3">Nexus</text>
+    <text x="22" y="77" class="sub">Planetary Dashboard · Flutter App</text>
+    <text x="22" y="101" class="desc">Glassmorphic space app aggregating NASA APOD, ISS</text>
+    <text x="22" y="118" class="desc">tracking, Open-Meteo &amp; Wikipedia into one live feed.</text>
 
-    <g clip-path="url(#cardClip)">
-      <!-- Sweeping glass sheen -->
-      <rect x="-180" y="-20" width="140" height="240" fill="url(#sheenGrad)" transform="skewX(-20)">
-        <animate attributeName="x" values="-180; 600; 600" keyTimes="0; 0.38; 1" dur="7.5s" repeatCount="indefinite" />
-      </rect>
+    <rect x="22" y="133" width="60" height="20" rx="5" class="tagBg" />
+    <text x="52" y="146.5" text-anchor="middle" class="tagTxt">Flutter</text>
+    <rect x="88" y="133" width="46" height="20" rx="5" class="tagBg" />
+    <text x="111" y="146.5" text-anchor="middle" class="tagTxt">Dart</text>
+    <rect x="140" y="133" width="76" height="20" rx="5" class="tagBg" />
+    <text x="178" y="146.5" text-anchor="middle" class="tagTxt">REST APIs</text>
+    <rect x="222" y="133" width="96" height="20" rx="5" class="tagBg" />
+    <text x="270" y="146.5" text-anchor="middle" class="tagTxt">Glassmorphism</text>
 
-      <!-- Header bar -->
-      <path d="M 0 14 Q 0 0 14 0 L 420 0 Q 434 0 434 14 L 434 30 L 0 30 Z" fill="#1a163f" />
-      <line x1="0" y1="30" x2="434" y2="30" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1" />
-      <circle cx="18" cy="15" r="4.5" fill="#ff5f56" />
-      <circle cx="33" cy="15" r="4.5" fill="#ffbd2e" />
-      <circle cx="48" cy="15" r="4.5" fill="#27c93f" />
-      <text x="418" y="19" text-anchor="end" class="file">nexus.dart</text>
-
-      <!-- Live mini-animation: orbiting planet & satellite -->
-      <g>
-        <ellipse cx="392" cy="64" rx="34" ry="11" transform="rotate(-16 392 64)" fill="none" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1.2" stroke-dasharray="3 3" />
-        <circle cx="392" cy="64" r="15" fill="url(#planetGrad)" />
-        <circle cx="392" cy="64" r="15" fill="none" stroke="#7dd3fc" stroke-opacity="0.45" stroke-width="0.9" />
-        <circle r="3.4" fill="#38bdf8" filter="url(#glow)">
-          <animateMotion dur="4.2s" repeatCount="indefinite">
-            <mpath href="#orbitPath" />
-          </animateMotion>
-        </circle>
-        <circle cx="362" cy="46" r="1.1" fill="#e0f2fe"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.2s" repeatCount="indefinite" /></circle>
-        <circle cx="422" cy="82" r="1" fill="#c4b5fd"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.1s" repeatCount="indefinite" /></circle>
-      </g>
-
-      <!-- Text content -->
-      <text x="20" y="60" class="h3">🪐 Nexus</text>
-      <text x="20" y="79" class="sub">Planetary Dashboard • Flutter App</text>
-      <text x="20" y="103" class="desc">Glassmorphic space app aggregating NASA APOD, ISS</text>
-      <text x="20" y="120" class="desc">tracking, Open-Meteo &amp; Wikipedia into one live feed.</text>
-
-      <!-- Tech tags -->
-      <rect x="20" y="136" width="66" height="22" rx="6" class="tagBg" />
-      <text x="53" y="151" text-anchor="middle" class="tagTxt">Flutter</text>
-      <rect x="93" y="136" width="52" height="22" rx="6" class="tagBg" />
-      <text x="119" y="151" text-anchor="middle" class="tagTxt">Dart</text>
-      <rect x="152" y="136" width="84" height="22" rx="6" class="tagBg" />
-      <text x="194" y="151" text-anchor="middle" class="tagTxt">REST APIs</text>
-      <rect x="243" y="136" width="104" height="22" rx="6" class="tagBg" />
-      <text x="295" y="151" text-anchor="middle" class="tagTxt">Glassmorphism</text>
-
-      <!-- Bottom live telemetry bar -->
-      <line x1="20" y1="168" x2="414" y2="168" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1" />
-      <circle cx="25" cy="180" r="3" fill="#22c55e">
-        <animate attributeName="opacity" values="0.45;1;0.45" dur="1.8s" repeatCount="indefinite" />
-      </circle>
-      <text x="34" y="183" class="status">PUBLISHED · INDUS APP STORE</text>
-      <text x="414" y="183" text-anchor="end" class="cta">VIEW REPO →</text>
-    </g>
-
-    <!-- Racing neon border beam -->
-    <rect width="434" height="192" rx="14" fill="none" stroke="url(#beamGrad)" stroke-width="1.8"
-          pathLength="100" stroke-dasharray="22 78" stroke-linecap="round" filter="url(#glow)">
-      <animate attributeName="stroke-dashoffset" from="0" to="-100" dur="5.8s" repeatCount="indefinite" />
-    </rect>
+    <line x1="22" y1="162" x2="412" y2="162" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1" />
+    <circle cx="26" cy="173" r="2.8" fill="#22c55e">
+      <animate attributeName="opacity" values="0.55;1;0.55" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+    <text x="35" y="176" class="meta">Published · Indus App Store</text>
+    <text x="412" y="176" text-anchor="end" class="link">Repository →</text>
   </g>
 </svg>

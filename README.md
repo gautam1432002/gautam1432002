@@ -14,11 +14,13 @@
 
 I build Flutter apps and Django/Spring Boot backends with AI features.
 
-📧 [vermagautam637@gmail.com](mailto:vermagautam637@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/gautamverma114) · 🌐 [Portfolio](https://gautam-verma-portfolio.vercel.app)
+[vermagautam637@gmail.com](mailto:vermagautam637@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/gautamverma114) &nbsp;·&nbsp; [Portfolio](https://gautam-verma-portfolio.vercel.app)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,50:a855f7,100:0f0c29&height=3&section=header" alt="" />
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,50:a855f7,100:0f0c29&height=2&section=header" alt="" />
 
 ## 〔 SYSTEM.PROFILE 〕
 
@@ -26,7 +28,9 @@ I build Flutter apps and Django/Spring Boot backends with AI features.
   <img src="./assets/terminal.svg" alt="Compact status terminal showing Gautam Verma is online in Indore, India, building Foldly Studio and ProReach, open to SDE and Flutter roles" width="100%" />
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:38bdf8,100:0f0c29&height=3&section=header" alt="" />
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:38bdf8,100:0f0c29&height=2&section=header" alt="" />
 
 ## 〔 FEATURED.BUILDS 〕
 
@@ -40,31 +44,26 @@ I build Flutter apps and Django/Spring Boot backends with AI features.
     <img src="./assets/cricflow.svg" alt="CricFlow AI — Live IPL Agent-Workflow Dashboard built with React, Framer Motion, Tailwind, and GenAI" width="410" />
   </a>
 
-  <br/>
+  <br/><br/>
 
-  <img src="./assets/projects-marquee.svg" alt="Scrolling project showcase: Nexus, SyncWave, ProbablePaper AI, CricFlow AI, Taarunyam, PhishGuard, ProReach, and Foldly Studio" width="100%" />
-
-  <br/>
-
-  **More Builds:** 🎓 [**Taarunyam**](https://github.com/gautam1432002/TechAPP) (`React Native` `Expo` `Django`) • 🛡️ **PhishGuard** (`React` `Flask` `AI Security`) • 📨 [**ProReach**](https://github.com/gautam1432002/Job-Email-App) (`React Native` `Firebase`)
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,50:a855f7,100:0f0c29&height=3&section=header" alt="" />
-
-## 〔 EXPERIENCE 〕
-
-<div align="center">
-  <img src="./assets/career-timeline.svg" alt="Animated career timeline showing OctaNet Software Services (Oct–Nov 2023), Systemic Altruism (Jan–May 2025), B.Tech CSE (2026), and currently open to full-time and freelance roles" width="100%" />
+  <sub>**More Builds:** &nbsp;[**Taarunyam**](https://github.com/gautam1432002/TechAPP) (`React Native` `Expo` `Django`) &nbsp;·&nbsp; **PhishGuard** (`React` `Flask` `AI Security`) &nbsp;·&nbsp; [**ProReach**](https://github.com/gautam1432002/Job-Email-App) (`React Native` `Firebase`)</sub>
 </div>
 
 <br/>
 
-- **Backend Developer Intern · Systemic Altruism** *(Jan 2025 – May 2025)*
-  - Developed and maintained RESTful APIs using Java, JDBC, and MySQL.
-- **Java Web Developer Intern · OctaNet Software Services** *(Oct 2023 – Nov 2023)*
-  - Built server-side modules and full-stack web features using Java, HTML5, and CSS3.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,50:a855f7,100:0f0c29&height=2&section=header" alt="" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:38bdf8,100:0f0c29&height=3&section=header" alt="" />
+## 〔 EXPERIENCE 〕
+
+**Backend Developer Intern · Systemic Altruism** &nbsp;<sub>`Jan 2025 – May 2025`</sub>
+- Developed and maintained RESTful APIs using Java, JDBC, and MySQL.
+
+**Java Web Developer Intern · OctaNet Software Services** &nbsp;<sub>`Oct 2023 – Nov 2023`</sub>
+- Built server-side modules and full-stack web features using Java, HTML5, and CSS3.
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:38bdf8,100:0f0c29&height=2&section=header" alt="" />
 
 ## 〔 TECH.STACK 〕
 
@@ -74,22 +73,22 @@ I build Flutter apps and Django/Spring Boot backends with AI features.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,50:a855f7,100:0f0c29&height=3&section=header" alt="" />
+<br/>
 
-## 〔 GITHUB.ACTIVITY 〕 <sub>live // eaten in real time</sub>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,50:a855f7,100:0f0c29&height=2&section=header" alt="" />
+
+## 〔 GITHUB.ACTIVITY 〕 <sub>live</sub>
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gautam1432002/gautam1432002/output/github-contribution-grid-snake-dark.svg">
     <img alt="Animated snake eating Gautam Verma's GitHub contribution grid" src="https://raw.githubusercontent.com/gautam1432002/gautam1432002/output/github-contribution-grid-snake.svg" width="100%">
   </picture>
-
-  <br/><br/>
-
-  <img src="https://github-readme-stats.vercel.app/api?username=gautam1432002&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=38bdf8&icon_color=a855f7&text_color=e2e8f0" alt="Gautam Verma's GitHub stats card" width="60%" />
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:38bdf8,100:0f0c29&height=3&section=header" alt="" />
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:38bdf8,100:0f0c29&height=2&section=header" alt="" />
 
 ## 〔 TRANSMISSION.LINKS 〕
 
@@ -100,4 +99,6 @@ I build Flutter apps and Django/Spring Boot backends with AI features.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:2e1065,100:38bdf8&height=120&section=footer" alt="Cosmic purple-to-cyan waving footer banner" />
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:2e1065,100:38bdf8&height=110&section=footer" alt="Cosmic purple-to-cyan waving footer banner" />
