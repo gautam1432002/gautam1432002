@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 242" width="100%" role="img" aria-label="My Skills — Technologies I Master: Python, Java, Dart, Flutter, Django, Spring Boot, React, Firebase, and Git with honest Core, Strong, and Working tier bars">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0c19" />
+      <stop offset="100%" stop-color="#0e1023" />
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6d28d9" />
+      <stop offset="100%" stop-color="#a78bfa" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .eyebrow { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 9.8px; font-weight: 700; fill: #a78bfa; letter-spacing: 1.6px; }
+    .h2 { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 24px; font-weight: 800; fill: #f8fafc; letter-spacing: -0.4px; }
+    .colHead { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 9.5px; font-weight: 600; fill: #64748b; letter-spacing: 1.2px; }
+    .skill { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 13px; font-weight: 600; fill: #f1f5f9; }
+    .tier { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; font-weight: 600; fill: #94a3b8; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 9.5px; font-weight: 800; }
+  </style>
+
+  <rect x="2" y="2" width="896" height="238" rx="16" fill="url(#bgGrad)" stroke="#232645" stroke-width="1.2" />
+
+  <!-- Centered header -->
+  <text x="450" y="34" text-anchor="middle" class="eyebrow">MY SKILLS</text>
+  <text x="450" y="61" text-anchor="middle" class="h2">Technologies I Master</text>
+
+  <!-- COLUMN 1: Languages -->
+  <g transform="translate(46, 86)">
+    <text x="0" y="0" class="colHead">LANGUAGES</text>
+
+    <!-- Python (Core) -->
+    <g transform="translate(0, 14)">
+      <rect width="26" height="26" rx="6" fill="#171936" stroke="#2d325a" stroke-width="1" />
+      <text x="13" y="16.5" text-anchor="middle" class="mono" fill="#38bdf8">PY</text>
+      <text x="36" y="12" class="skill">Python</text>
+      <text x="244" y="12" text-anchor="end" class="tier">Core</text>
+      <rect x="36" y="19" width="208" height="5" rx="2.5" fill="#1c1f3d" />
+      <rect x="36" y="19" width="188" height="5" rx="2.5" fill="url(#barGrad)" />
+    </g>
+
+    <!-- Java (Core) -->
+    <g transform="translate(0, 56)">
+      <rect width="26" height="26" rx="6" fill="#171936" stroke="#2d325a" stroke-width="1" />
+      <text x="13" y="16.5" text-anchor="middle" class="mono" fill="#f59e0b">JV</text>
+      <text x="36" y="12" class="skill">Java</text>
+      <text x="244" y="12" text-anchor="end" class="tier">Core</text>
+      <rect x="36" y="19" width="208" height="5" rx="2.5" fill="#1c1f3d" />
+      <rect x="36" y="19" width="184" height="5" rx="2.5" fill="url(#barGrad)" />
+    </g>
+
+    <!-- Dart (Strong) -->
+    <g transform="translate(0, 98)">
+      <rect width="26" height="26" rx="6" fill="#171936" stroke="#2d325a" stroke-width="1" />
+      <text x="13" y="16.5" text-anchor="middle" class="mono" fill="#38bdf8">DT</text>
+      <text x="36" y="12" class="skill">Dart</text>
+      <text x="244" y="12" text-anchor="end" class="tier">Strong</text>
+      <rect x="36" y="19" width="208" height="5" rx="2.5" fill="#1c1f3d" />
+      <rect x="36" y="19" width="166" height="5" rx="2.5" fill="url(#barGrad)" />
+    </g>
+  </g>
+
+  <!-- COLUMN 2: Frameworks -->
+  <g transform="translate(328, 86)">
+    <text x="0" y="0" class="colHead">FRAMEWORKS</text>
+
+    <!-- Flutter (Core) -->
+    <g transform="translate(0, 14)">
+      <rect width="26" height="26" rx="6" fill="#171936" stroke="#2d325a" stroke-width="1" />
+      <text x="13" y="16.5" text-anchor="middle" class="mono" fill="#60a5fa">FL</text>
+      <text x="36" y="12" class="skill">Flutter</text>
+      <text x="244" y="12" text-anchor="end" class="tier">Core</text>
+      <rect x="36" y="19" width="208" height="5" rx="2.5" fill="#1c1f3d" />
+      <rect x="36" y="19" width="186" height="5" rx="2.5" fill="url(#barGrad)" />
+    </g>
+
+    <!-- Django (Strong) -->
+    <g transform="translate(0, 56)">
+      <rect width="26" height="26" rx="6" fill="#171936" stroke="#2d325a" stroke-width="1" />
+      <text x="13" y="16.5" text-anchor="middle" class="mono" fill="#22c55e">DJ</text>
+      <text x="36" y="12" class="skill">Django</text>
+      <text x="244" y="12" text-anchor="end" class="tier">Strong</text>
+      <rect x="36" y="19" width="208" height="5" rx="2.5" fill="#1c1f3d" />
+      <rect x="36" y="19" width="170" height="5" rx="2.5" fill="url(#barGrad)" />
+    </g>
+
+    <!-- Spring Boot (Strong) -->
+    <g transform="translate(0, 98)">
+      <rect width="26" height="26" rx="6" fill="#171936" stroke="#2d325a" stroke-width="1" />
+      <text x="13" y="16.5" text-anchor="middle" class="mono" fill="#4ade80">SB</text>
+      <text x="36" y="12" class="skill">Spring Boot</text>
+      <text x="244" y="12" text-anchor="end" class="tier">Strong</text>
+      <rect x="36" y="19" width="208" height="5" rx="2.5" fill="#1c1f3d" />
+      <rect x="36" y="19" width="158" height="5" rx="2.5" fill="url(#barGrad)" />
+    </g>
+  </g>
+
+  <!-- COLUMN 3: Frontend & Cloud -->
+  <g transform="translate(610, 86)">
+    <text x="0" y="0" class="colHead">FRONTEND &amp; TOOLS</text>
+
+    <!-- React (Strong) -->
+    <g transform="translate(0, 14)">
+      <rect width="26" height="26" rx="6" fill="#171936" stroke="#2d325a" stroke-width="1" />
+      <text x="13" y="16.5" text-anchor="middle" class="mono" fill="#67e8f9">RC</text>
+      <text x="36" y="12" class="skill">React &amp; RN</text>
+      <text x="244" y="12" text-anchor="end" class="tier">Strong</text>
+      <rect x="36" y="19" width="208" height="5" rx="2.5" fill="#1c1f3d" />
+      <rect x="36" y="19" width="166" height="5" rx="2.5" fill="url(#barGrad)" />
+    </g>
+
+    <!-- Firebase (Working) -->
+    <g transform="translate(0, 56)">
+      <rect width="26" height="26" rx="6" fill="#171936" stroke="#2d325a" stroke-width="1" />
+      <text x="13" y="16.5" text-anchor="middle" class="mono" fill="#fbbf24">FB</text>
+      <text x="36" y="12" class="skill">Firebase / SQL</text>
+      <text x="244" y="12" text-anchor="end" class="tier">Working</text>
+      <rect x="36" y="19" width="208" height="5" rx="2.5" fill="#1c1f3d" />
+      <rect x="36" y="19" width="144" height="5" rx="2.5" fill="url(#barGrad)" />
+    </g>
+
+    <!-- Git (Strong) -->
+    <g transform="translate(0, 98)">
+      <rect width="26" height="26" rx="6" fill="#171936" stroke="#2d325a" stroke-width="1" />
+      <text x="13" y="16.5" text-anchor="middle" class="mono" fill="#f87171">GT</text>
+      <text x="36" y="12" class="skill">Git &amp; REST APIs</text>
+      <text x="244" y="12" text-anchor="end" class="tier">Strong</text>
+      <rect x="36" y="19" width="208" height="5" rx="2.5" fill="#1c1f3d" />
+      <rect x="36" y="19" width="174" height="5" rx="2.5" fill="url(#barGrad)" />
+    </g>
+  </g>
+</svg>

@@ -1,95 +1,59 @@
 <div align="center">
 
-<img src="./assets/valley-banner.svg" alt="Gautam Verma cosmic valley banner with animated stars, shooting star, glowing handheld device, and drone LED" width="100%" />
+<!-- Top Navigation Header -->
+<a href="mailto:vermagautam637@gmail.com">
+  <img src="./assets/cc-header.svg" alt="GautamVerma — Developer Profile Header with Hire Me button" width="100%" />
+</a>
+
+<!-- Hero Split Section -->
+<img src="./assets/cc-hero.svg" alt="Hi, I'm Gautam Verma — I build apps and AI backends. B.Tech CSE 2026 developer specializing in Flutter, Django, Spring Boot, and applied AI." width="100%" />
+
+<a href="https://gautam-verma-portfolio.vercel.app"><img src="./assets/cc-btn-work.svg" alt="View My Work — Portfolio" height="38" /></a>
+&nbsp;&nbsp;
+<a href="mailto:vermagautam637@gmail.com"><img src="./assets/cc-btn-email.svg" alt="Email Me — vermagautam637@gmail.com" height="38" /></a>
+
+<br/><br/>
+
+<!-- About Me + 2x2 Verified Stats -->
+<img src="./assets/cc-about-stats.svg" alt="About Gautam Verma and verified stats: 2 Internships (Systemic Altruism and OctaNet), 51 Public Repos (49 original), 288+ Contributions last year, 1 Published App (Nexus on Indus App Store)" width="100%" />
+
+<br/><br/>
+
+<!-- My Skills: 3-Column Visual Bar Grid -->
+<img src="./assets/cc-skills.svg" alt="My Skills — Technologies I Master: Python, Java, Dart, Flutter, Django, Spring Boot, React & RN, Firebase / SQL, and Git & REST APIs" width="100%" />
+
+<br/><br/>
+
+<!-- Featured Projects: 01 / 02 / 03 Showcase Row -->
+<sub><strong>FEATURED PROJECTS</strong></sub>
+
+### Some of My Recent Work
+
+<a href="https://github.com/gautam1432002/Naxus-Flutter-App"><img src="./assets/cc-proj-01-nexus.svg" alt="01 Nexus — Glassmorphic Flutter planetary dashboard published on Indus App Store" width="32%" /></a>&nbsp;<a href="https://github.com/gautam1432002/CricBoard-AI"><img src="./assets/cc-proj-02-cricflow.svg" alt="02 CricFlow AI — Live IPL AI agent-workflow Kanban dashboard" width="32%" /></a>&nbsp;<a href="https://github.com/gautam1432002/Job-Email-App"><img src="./assets/cc-proj-03-proreach.svg" alt="03 ProReach — Mobile job-email automation built with Expo, Django, and Google Gemini" width="32%" /></a>
 
 <br/>
 
-<img src="./assets/hero-intro.svg" alt="Gautam Verma — Backend Developer, Flutter Engineer, GenAI. B.Tech CSE 2026, open to full-time roles and freelance work." width="100%" />
+<sub><strong>More Builds:</strong> &nbsp;<a href="https://github.com/gautam1432002/TechAPP"><strong>Taarunyam</strong></a> (<code>Expo</code> · <code>Django</code>) &nbsp;·&nbsp; <strong>SyncWave</strong> (<code>Django</code> · <code>Redis</code>) &nbsp;·&nbsp; <strong>ProbablePaper&nbsp;AI</strong> (<code>TinyLlama</code>) &nbsp;·&nbsp; <strong>PhishGuard</strong> (<code>React</code> · <code>Flask</code>)</sub>
 
-<br/>
+<br/><br/>
 
-<a href="mailto:vermagautam637@gmail.com"><img src="./assets/btn-hero-email.svg" alt="Email: vermagautam637@gmail.com" height="38" /></a>
-&nbsp;
-<a href="https://www.linkedin.com/in/gautamverma114"><img src="./assets/btn-linkedin.svg" alt="LinkedIn: gautamverma114" height="38" /></a>
-&nbsp;
-<a href="https://gautam-verma-portfolio.vercel.app"><img src="./assets/btn-portfolio.svg" alt="Portfolio: gautam-verma-portfolio.vercel.app" height="38" /></a>
+<!-- Live Contribution Snake -->
+<sub><strong>GITHUB ACTIVITY</strong> · <code>live</code></sub>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gautam1432002/gautam1432002/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Animated snake eating Gautam Verma's GitHub contribution grid" src="https://raw.githubusercontent.com/gautam1432002/gautam1432002/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
+
+<br/><br/>
+
+<!-- 3-Column Footer with Experience Spotlight -->
+<a href="mailto:vermagautam637@gmail.com">
+  <img src="./assets/cc-footer.svg" alt="Let's Work Together — Have a project in mind? Experience: Systemic Altruism (Jan–May 2025) and OctaNet Software Services (Oct–Nov 2023)." width="100%" />
+</a>
+
+<sub><a href="https://github.com/gautam1432002">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/gautamverma114">LinkedIn</a> &nbsp;·&nbsp; <a href="https://gautam-verma-portfolio.vercel.app">Portfolio</a> &nbsp;·&nbsp; <a href="mailto:vermagautam637@gmail.com">vermagautam637@gmail.com</a></sub>
 
 </div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,50:a855f7,100:38bdf8&height=2&section=header" alt="" />
-
-## 〔 SYSTEM.PROFILE 〕
-
-<div align="center">
-  <img src="./assets/terminal.svg" alt="Compact status terminal showing Gautam Verma is online in Indore, India, building Foldly Studio and ProReach, open to SDE and Flutter roles" width="100%" />
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:38bdf8,100:a855f7&height=2&section=header" alt="" />
-
-## 〔 FEATURED.BUILDS 〕
-
-<div align="center">
-  <a href="https://github.com/gautam1432002/Naxus-Flutter-App"><img src="./assets/nexus.svg" alt="Nexus — Planetary Dashboard Flutter App published on Indus App Store" width="48.5%" /></a>&nbsp;<img src="./assets/syncwave.svg" alt="SyncWave — Synchronized Group Music Streaming built with Django, WebSockets, and Redis" width="48.5%" />
-
-  <img src="./assets/probable-paper.svg" alt="ProbablePaper AI — Local LLM Exam Question Predictor built with spaCy, QLoRA, TinyLlama, and Streamlit" width="48.5%" />&nbsp;<a href="https://github.com/gautam1432002/CricBoard-AI"><img src="./assets/cricflow.svg" alt="CricFlow AI — Live IPL Agent-Workflow Dashboard built with React, Framer Motion, Tailwind, and GenAI" width="48.5%" /></a>
-
-  <br/>
-
-  <sub><strong>More Builds:</strong> &nbsp;<a href="https://github.com/gautam1432002/TechAPP"><strong>Taarunyam</strong></a> (<code>Expo</code> · <code>Django</code>) &nbsp;·&nbsp; <strong>PhishGuard</strong> (<code>React</code> · <code>Flask</code> · <code>AI</code>) &nbsp;·&nbsp; <a href="https://github.com/gautam1432002/Job-Email-App"><strong>ProReach</strong></a> (<code>React&nbsp;Native</code> · <code>Firebase</code>)</sub>
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,50:a855f7,100:38bdf8&height=2&section=header" alt="" />
-
-## 〔 EXPERIENCE 〕
-
-- **Backend Developer Intern · Systemic Altruism** — <sub><em>Jan&nbsp;2025&nbsp;–&nbsp;May&nbsp;2025</em></sub><br/>
-  Developed and maintained RESTful APIs using Java, JDBC, and MySQL.
-- **Java Web Developer Intern · OctaNet Software Services** — <sub><em>Oct&nbsp;2023&nbsp;–&nbsp;Nov&nbsp;2023</em></sub><br/>
-  Built server-side modules and full-stack web features using Java, HTML5, and CSS3.
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:38bdf8,100:a855f7&height=2&section=header" alt="" />
-
-## 〔 TECH.STACK 〕
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=py,java,dart,flutter,django,spring,react,js,cs,dotnet,postgres,mysql,firebase,git,vscode,figma&theme=dark&perline=8" alt="Tech stack icons: Python, Java, Dart, Flutter, Django, Spring Boot, React, JavaScript, C#, .NET, PostgreSQL, MySQL, Firebase, Git, VS Code, and Figma" />
-
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,50:a855f7,100:38bdf8&height=2&section=header" alt="" />
-
-## 〔 GITHUB.ACTIVITY 〕 <sub>live</sub>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gautam1432002/gautam1432002/output/github-contribution-grid-snake-dark.svg">
-    <img alt="Animated snake eating Gautam Verma's GitHub contribution grid" src="https://raw.githubusercontent.com/gautam1432002/gautam1432002/output/github-contribution-grid-snake.svg" width="100%">
-  </picture>
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:38bdf8,100:a855f7&height=2&section=header" alt="" />
-
-## 〔 TRANSMISSION.LINKS 〕
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/gautamverma114"><img src="./assets/btn-linkedin.svg" alt="LinkedIn: gautamverma114" height="38" /></a>
-  &nbsp;&nbsp;
-  <a href="mailto:vermagautam637@gmail.com"><img src="./assets/btn-email.svg" alt="Email Gautam Verma" height="38" /></a>
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:3b1d7a,100:38bdf8&height=92&section=footer" alt="Cosmic purple-to-cyan waving footer banner" />
