@@ -64,6 +64,11 @@
 
 <br/><br/>
 
+<!-- Developer Manifesto (Dream · Plan · Code · Make it happen) -->
+<img src="./assets/cc-manifesto.svg" alt="Don't just dream about it. Plan it. Code it. Make it happen." width="100%" />
+
+<br/><br/>
+
 <!-- 3-Column Footer with Experience Spotlight -->
 <a href="mailto:vermagautam637@gmail.com">
   <img src="./assets/cc-footer.svg" alt="Let's Work Together — Have a project in mind? Experience: Systemic Altruism (Jan–May 2025) and OctaNet Software Services (Oct–Nov 2023)." width="100%" />
