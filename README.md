@@ -1,98 +1,104 @@
 <div align="center">
 
-<img src="./assets/valley-banner.png" alt="Gautam Verma Cosmic Banner" width="100%" />
+<img src="./assets/valley-banner.svg" alt="Gautam Verma cosmic valley banner with animated stars, shooting star, glowing handheld device, and drone LED" width="100%" />
 
 <br/><br/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Gautam+Verma+~+%24+developer;Backend+Developer+%C3%97+Flutter+Engineer+%C3%97+GenAI+Explorer;Building+Glassmorphic+UIs+%26+Scalable+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Gautam+Verma+~+%24+developer;Backend+Developer+%C3%97+Flutter+Engineer+%C3%97+GenAI+Explorer;Building+Glassmorphic+UIs+%26+Scalable+Systems" alt="Animated typing intro: Gautam Verma — Backend Developer, Flutter Engineer, and GenAI Explorer" />
 </a>
 
 <br/>
 
-![Signal Received](https://komarev.com/ghpvc/?username=gautam1432002&label=SIGNAL+RECEIVED&color=a855f7&style=for-the-badge&labelColor=0f0c29)
+**B.Tech CSE 2026 · Open to full-time roles and freelance work**
+
+I build Flutter apps and Django/Spring Boot backends with AI features.
+
+[vermagautam637@gmail.com](mailto:vermagautam637@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/gautamverma114) &nbsp;·&nbsp; [Portfolio](https://gautam-verma-portfolio.vercel.app)
 
 </div>
 
-<img src="./assets/divider-cyan.svg" alt="" width="100%" />
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,50:a855f7,100:0f0c29&height=2&section=header" alt="" />
 
 ## 〔 SYSTEM.PROFILE 〕
 
 <div align="center">
-  <img src="./assets/terminal.svg" alt="System Profile Terminal" width="100%" />
+  <img src="./assets/terminal.svg" alt="Compact status terminal showing Gautam Verma is online in Indore, India, building Foldly Studio and ProReach, open to SDE and Flutter roles" width="100%" />
 </div>
 
-<img src="./assets/divider-purple.svg" alt="" width="100%" />
+<br/>
 
-## 〔 CONTRIBUTION.GRID 〕 <sub>live // eaten in real time</sub>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:38bdf8,100:0f0c29&height=2&section=header" alt="" />
+
+## 〔 FEATURED.BUILDS 〕
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gautam1432002/gautam1432002/output/github-contribution-grid-snake-dark.svg">
-    <img alt="snake animation" src="https://raw.githubusercontent.com/gautam1432002/gautam1432002/output/github-contribution-grid-snake.svg" width="100%">
-  </picture>
+  <a href="https://github.com/gautam1432002/Naxus-Flutter-App">
+    <img src="./assets/nexus.svg" alt="Nexus — Planetary Dashboard Flutter App published on Indus App Store" width="410" />
+  </a>
+  <img src="./assets/syncwave.svg" alt="SyncWave — Synchronized Group Music Streaming built with Django, WebSockets, and Redis" width="410" />
+  <img src="./assets/probable-paper.svg" alt="ProbablePaper AI — Local LLM Exam Question Predictor built with spaCy, QLoRA, TinyLlama, and Streamlit" width="410" />
+  <a href="https://github.com/gautam1432002/CricBoard-AI">
+    <img src="./assets/cricflow.svg" alt="CricFlow AI — Live IPL Agent-Workflow Dashboard built with React, Framer Motion, Tailwind, and GenAI" width="410" />
+  </a>
+
+  <br/><br/>
+
+  <sub>**More Builds:** &nbsp;[**Taarunyam**](https://github.com/gautam1432002/TechAPP) (`React Native` `Expo` `Django`) &nbsp;·&nbsp; **PhishGuard** (`React` `Flask` `AI Security`) &nbsp;·&nbsp; [**ProReach**](https://github.com/gautam1432002/Job-Email-App) (`React Native` `Firebase`)</sub>
 </div>
 
-<img src="./assets/divider-cyan.svg" alt="" width="100%" />
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,50:a855f7,100:0f0c29&height=2&section=header" alt="" />
+
+## 〔 EXPERIENCE 〕
+
+**Backend Developer Intern · Systemic Altruism** &nbsp;<sub>`Jan 2025 – May 2025`</sub>
+- Developed and maintained RESTful APIs using Java, JDBC, and MySQL.
+
+**Java Web Developer Intern · OctaNet Software Services** &nbsp;<sub>`Oct 2023 – Nov 2023`</sub>
+- Built server-side modules and full-stack web features using Java, HTML5, and CSS3.
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:38bdf8,100:0f0c29&height=2&section=header" alt="" />
 
 ## 〔 TECH.STACK 〕
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,java,dart,flutter,django,spring,react,js,cs,dotnet,postgres,mysql,git,vscode,figma&theme=dark&perline=8" />
-
-<br/><br/>
-
-![Python](https://img.shields.io/badge/-Python-0F0C29?style=for-the-badge&logo=python&logoColor=38BDF8)
-![Java](https://img.shields.io/badge/-Java-0F0C29?style=for-the-badge&logo=openjdk&logoColor=A855F7)
-![Flutter](https://img.shields.io/badge/-Flutter-0F0C29?style=for-the-badge&logo=flutter&logoColor=38BDF8)
-![Django](https://img.shields.io/badge/-Django-0F0C29?style=for-the-badge&logo=django&logoColor=22C55E)
-![React](https://img.shields.io/badge/-React-0F0C29?style=for-the-badge&logo=react&logoColor=38BDF8)
-![Spring Boot](https://img.shields.io/badge/-Spring_Boot-0F0C29?style=for-the-badge&logo=spring-boot&logoColor=22C55E)
+<img src="https://skillicons.dev/icons?i=py,java,dart,flutter,django,spring,react,js,cs,dotnet,postgres,mysql,firebase,git,vscode,figma&theme=dark&perline=8" alt="Tech stack icons: Python, Java, Dart, Flutter, Django, Spring Boot, React, JavaScript, C#, .NET, PostgreSQL, MySQL, Firebase, Git, VS Code, and Figma" />
 
 </div>
-
-<img src="./assets/divider-purple.svg" alt="" width="100%" />
-
-## 〔 FEATURED.BUILDS 〕
-
-<div align="center">
-  <img src="./assets/featured-builds.svg" alt="Featured Builds" width="100%" />
-
-  <br/><br/>
-
-  **More Builds:** 🎓 **Taarunyam** (`React Native` `Expo` `Django`) • 🛡️ **PhishGuard** (`React` `Flask` `AI Security`) • 📨 **ProReach** (`React Native` `Firebase`)
-</div>
-
-<img src="./assets/divider-cyan.svg" alt="" width="100%" />
-
-## 〔 LIVE.METRICS 〕
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=gautam1432002&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=38bdf8&icon_color=a855f7&text_color=e2e8f0" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gautam1432002&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=38bdf8&text_color=e2e8f0" width="43%"/>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=gautam1432002&theme=tokyonight&hide_border=true&background=0f0c29&stroke=38bdf8&ring=a855f7&fire=22c55e&currStreakLabel=38bdf8" width="60%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,50:a855f7,100:0f0c29&height=2&section=header" alt="" />
+
+## 〔 GITHUB.ACTIVITY 〕 <sub>live</sub>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gautam1432002/gautam1432002/output/github-contribution-grid-snake-dark.svg">
+    <img alt="Animated snake eating Gautam Verma's GitHub contribution grid" src="https://raw.githubusercontent.com/gautam1432002/gautam1432002/output/github-contribution-grid-snake.svg" width="100%">
+  </picture>
+</div>
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gautam1432002&theme=tokyo-night&bg_color=0f0c29&color=38bdf8&line=a855f7&point=22c55e&hide_border=true&area=true" width="95%"/>
-
-</div>
-
-<img src="./assets/divider-purple.svg" alt="" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:38bdf8,100:0f0c29&height=2&section=header" alt="" />
 
 ## 〔 TRANSMISSION.LINKS 〕
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/-gautam1432002-0F0C29?style=for-the-badge&logo=github&logoColor=38BDF8)](https://github.com/gautam1432002)
 [![LinkedIn](https://img.shields.io/badge/-gautamverma114-0F0C29?style=for-the-badge&logo=linkedin&logoColor=A855F7)](https://www.linkedin.com/in/gautamverma114)
 [![Email](https://img.shields.io/badge/-Email-0F0C29?style=for-the-badge&logo=gmail&logoColor=22C55E)](mailto:vermagautam637@gmail.com)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:2e1065,100:38bdf8&height=120&section=footer"/>
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:2e1065,100:38bdf8&height=110&section=footer" alt="Cosmic purple-to-cyan waving footer banner" />
