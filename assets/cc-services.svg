@@ -8,7 +8,7 @@
       <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.16" />
       <stop offset="100%" stop-color="#080914" stop-opacity="0" />
     </radialGradient>
-    <filter id="iconGlow" filterUnits="userSpaceOnUse" x="0" y="0" width="900" height="184">
+    <filter id="iconGlow" filterUnits="userSpaceOnUse" x="-36" y="-36" width="72" height="72">
       <feGaussianBlur stdDeviation="2.2" result="blur" />
       <feMerge>
         <feMergeNode in="blur" />

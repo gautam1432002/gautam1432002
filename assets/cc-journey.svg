@@ -37,6 +37,13 @@
         <feMergeNode in="SourceGraphic" />
       </feMerge>
     </filter>
+    <filter id="nodeGlow" filterUnits="userSpaceOnUse" x="-30" y="-30" width="60" height="60">
+      <feGaussianBlur stdDeviation="2.4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
   </defs>
 
   <style>
@@ -105,7 +112,7 @@
         <animate attributeName="r" values="13;23" dur="2.6s" repeatCount="indefinite" />
         <animate attributeName="opacity" values="0.7;0" dur="2.6s" repeatCount="indefinite" />
       </circle>
-      <circle r="13.5" fill="#13223b" stroke="#38bdf8" stroke-width="1.6" filter="url(#glow)" />
+      <circle r="13.5" fill="#13223b" stroke="#38bdf8" stroke-width="1.6" filter="url(#nodeGlow)" />
       <!-- Paper-plane glyph (nod to Image 2) -->
       <path d="M -5 0 L 6 -5 L 2 6 L -1 1 Z" fill="#38bdf8" />
       <text x="0" y="30" text-anchor="middle" class="date" style="fill:#38bdf8;font-weight:700;">NOW</text>

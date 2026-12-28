@@ -36,7 +36,7 @@
       <circle cx="622" cy="198" r="126" />
     </clipPath>
 
-    <filter id="softShadow" filterUnits="userSpaceOnUse" x="620" y="130" width="275" height="190">
+    <filter id="softShadow" filterUnits="objectBoundingBox" x="-30%" y="-30%" width="160%" height="160%">
       <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.55" />
     </filter>
   </defs>
