@@ -29,6 +29,18 @@
 
 <br/><br/>
 
+<!-- What I Build: 6-Icon Engineering Services Row -->
+<img src="./assets/cc-services.svg" alt="What I Build — Complete Engineering Solutions: Flutter Apps, Backend APIs, GenAI Systems, Full-Stack Web, Real-Time Apps, and UI/UX Systems" width="100%" />
+
+<br/><br/>
+
+<!-- Glowing Callout Banner (Neon Beacon CTA) -->
+<a href="mailto:vermagautam637@gmail.com">
+  <img src="./assets/cc-callout.svg" alt="Open to Opportunities — Need a builder for your project? Let's Talk via vermagautam637@gmail.com" width="100%" />
+</a>
+
+<br/><br/>
+
 <!-- Featured Projects: Editorial Header + 4-Card Tilted Showcase Row -->
 <a href="https://github.com/gautam1432002?tab=repositories">
   <img src="./assets/cc-projects-header.svg" alt="Featured Projects — Digital experiences that make an impact. Explore all repos on GitHub." width="100%" />
